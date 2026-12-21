@@ -1,7 +1,5 @@
 # ARCH_1_0_ACCE
 
-
-# ARCH 1.0 + ACCE
 ### Adaptive Causal Correction and Distributed Attention
 
 **An experimental multi-level neural architecture integrating ARCH 1.0 with ACCE attention mechanisms.**
