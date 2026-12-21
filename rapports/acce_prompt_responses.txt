@@ -1,0 +1,852 @@
+
+==========================================================================================
+P01 | super_attention | greedy | 0.272912s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ cont de cont de cont par cont de cont par cont par et cont par cont par
+
+==========================================================================================
+P01 | super_finetuned | greedy | 0.258190s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ cont le de cont de cont par et cont par et cont par et cont par et cont
+
+==========================================================================================
+P01 | acce_c_emb | greedy | 0.398473s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ cont par et cont par et cont par et cont par et cont par et par et cont
+
+==========================================================================================
+P01 | acce_c_st | greedy | 0.312400s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ cont de cont de cont par cont par cont de cont par et cont par cont par
+
+==========================================================================================
+P01 | acce_d | greedy | 0.222404s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ cont de cont de cont de cont par et cont par et par et par par par par 
+
+==========================================================================================
+P02 | super_attention | greedy | 0.251088s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ de de de de cont de cont par de cont par de cont par de cont de cont pa
+
+==========================================================================================
+P02 | super_finetuned | greedy | 0.226746s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ de de cont par de cont par et cont par et cont par et cont par et cont 
+
+==========================================================================================
+P02 | acce_c_emb | greedy | 0.295980s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ conte de conte de conte de de conte de de de de conte de conte de de co
+
+==========================================================================================
+P02 | acce_c_st | greedy | 0.308147s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ cont paration de cons de cont par et par cons de cont par et cont par e
+
+==========================================================================================
+P02 | acce_d | greedy | 0.225756s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ de de cont par de cont par et par de cont par et par et par par par par
+
+==========================================================================================
+P03 | super_attention | greedy | 0.207337s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ de de de de de de de de de de de cont de cont de cont par cont de cont 
+
+==========================================================================================
+P03 | super_finetuned | greedy | 0.256263s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ de de de de de de de de de cont de cont de cont par et cont par cont pa
+
+==========================================================================================
+P03 | acce_c_emb | greedy | 0.304276s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ de de de de de de de de de conte de de conte de conte de conte de de co
+
+==========================================================================================
+P03 | acce_c_st | greedy | 0.268070s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ de de de de de de de de de cont de cont de cont par cont par cont par c
+
+==========================================================================================
+P03 | acce_d | greedy | 0.188928s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ de de de de de de de de de de te de te de tration de de de cont de de c
+
+==========================================================================================
+P04 | super_attention | greedy | 0.201088s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ de cont par par cont par de cont par de cont par et par cont par et con
+
+==========================================================================================
+P04 | super_finetuned | greedy | 0.300460s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ de cont par et par cont par et par cont par et cont par et cont par et 
+
+==========================================================================================
+P04 | acce_c_emb | greedy | 0.289383s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ par et par et par par et par et par par par aus le de cont par et par e
+
+==========================================================================================
+P04 | acce_c_st | greedy | 0.306647s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ cont par par par cont par par cont par et par cons de cons de cont par 
+
+==========================================================================================
+P04 | acce_d | greedy | 0.232343s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ de cont pation et par et par par par et par par par par par et par par 
+
+==========================================================================================
+P05 | super_attention | greedy | 0.288352s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+ de de de de de de cont de cont de cont par de cont par de cont de cont 
+
+==========================================================================================
+P05 | super_finetuned | greedy | 0.237831s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+ de de de de de de cont de cont par et cont par et cont par cont par et 
+
+==========================================================================================
+P05 | acce_c_emb | greedy | 0.268256s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+ de de conte de conte de conte de conte de conte de conte de de de de co
+
+==========================================================================================
+P05 | acce_c_st | greedy | 0.307792s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+ de de de de de cont de cont de cont par et cont par cont par cont par c
+
+==========================================================================================
+P05 | acce_d | greedy | 0.216050s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+ de de de de de de de cont de cont par et cont par et cont par et cont p
+
+==========================================================================================
+P06 | super_attention | greedy | 0.220627s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ de de de de de de de de cont de cont par de cont par cont de cont de co
+
+==========================================================================================
+P06 | super_finetuned | greedy | 0.208842s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ de de de de de de de cont par et cont par et cont par cont par cont par
+
+==========================================================================================
+P06 | acce_c_emb | greedy | 0.332189s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ de de de par et par et par et par par par et cont par et cont par et pa
+
+==========================================================================================
+P06 | acce_c_st | greedy | 0.281195s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ de de de de de de cont par de cont par de cont de cont par et cont par 
+
+==========================================================================================
+P06 | acce_d | greedy | 0.232204s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ de de de de de de de te de tration de de de cont de cont de cont par et
+
+==========================================================================================
+P07 | super_attention | greedy | 0.240703s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+ de de de de de de de cont de cont de cont par de cont par cont de cont 
+
+==========================================================================================
+P07 | super_finetuned | greedy | 0.201849s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+ de de de de de de cont de cont de cont par et cont par cont par et cont
+
+==========================================================================================
+P07 | acce_c_emb | greedy | 0.297378s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+ de de conte de conte de conte de conte de conte de conte de de de de co
+
+==========================================================================================
+P07 | acce_c_st | greedy | 0.299064s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+ de de de de de de cont de cont par de cont par cont par et cont par con
+
+==========================================================================================
+P07 | acce_d | greedy | 0.208286s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+ de de de de de de de cont de cont de cont pation et cont par et par et 
+
+==========================================================================================
+P08 | super_attention | greedy | 0.243722s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ de de cont par de cont par de cont de cont par et cont par cont par et 
+
+==========================================================================================
+P08 | super_finetuned | greedy | 0.221645s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ de cont par et cont par et cont par et cont par et cont par et cont par
+
+==========================================================================================
+P08 | acce_c_emb | greedy | 0.317766s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ de conte de conte de conte de conte de de conte de de conte de de conte
+
+==========================================================================================
+P08 | acce_c_st | greedy | 0.288296s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ de cont par de cont par de cont par et cont par cont par et cont par et
+
+==========================================================================================
+P08 | acce_d | greedy | 0.242232s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ de cont par et par de cont par et par de cont par et par et par par par
+
+==========================================================================================
+P09 | super_attention | greedy | 0.307125s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+ de de de cont de cont de cont de cont de cont par cont par de cont par 
+
+==========================================================================================
+P09 | super_finetuned | greedy | 0.253543s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+ le de cont de cont de cont de cont et cont par cont par et cont par et 
+
+==========================================================================================
+P09 | acce_c_emb | greedy | 0.291236s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+ et cont et cont et cont par et conte cont par et conte cont par et par 
+
+==========================================================================================
+P09 | acce_c_st | greedy | 0.279958s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+ le de cont de cont de cont de cont de cont par cont par et cont par con
+
+==========================================================================================
+P09 | acce_d | greedy | 0.240153s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+ de de de de de cont de de cont de cont de cont par et cont par et par e
+
+==========================================================================================
+P10 | super_attention | greedy | 0.267879s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ de de de de de de de de de de de de cont de cont de cont par cont de co
+
+==========================================================================================
+P10 | super_finetuned | greedy | 0.217374s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ de de de de de de de de de de cont par et cont par et cont par cont par
+
+==========================================================================================
+P10 | acce_c_emb | greedy | 0.292705s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ par et par et par et par et par par et par aus le de cont par et par et
+
+==========================================================================================
+P10 | acce_c_st | greedy | 0.260296s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ de le de le de le de cont par et par cont par cont par cont par cont de
+
+==========================================================================================
+P10 | acce_d | greedy | 0.227490s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ de de de de de de de de de cont pation et cont par et cont par et cont 
+
+==========================================================================================
+P11 | super_attention | greedy | 0.258871s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ de de de de de de cont de de cont de cont par cont de cont par de cont 
+
+==========================================================================================
+P11 | super_finetuned | greedy | 0.202990s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ de de de cont par et cont par et cont par et cont par et cont par et co
+
+==========================================================================================
+P11 | acce_c_emb | greedy | 0.264654s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ de de de conte de de conte de de cont par et par et par et par et par p
+
+==========================================================================================
+P11 | acce_c_st | greedy | 0.264951s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ de de de cont par et par de cont par et cont par cont par cont par et c
+
+==========================================================================================
+P11 | acce_d | greedy | 0.244781s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ de de de de de de cont par et par et par cont par par et cont par de co
+
+==========================================================================================
+P12 | super_attention | greedy | 0.260378s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+ de de de de de de de cont de cont de cont par de cont de cont par de co
+
+==========================================================================================
+P12 | super_finetuned | greedy | 0.204543s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+ de de de de de cont de cont par et cont par et cont par cont par et con
+
+==========================================================================================
+P12 | acce_c_emb | greedy | 0.258524s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+ le de de cont par et par et par et par par et cont par et cont par et p
+
+==========================================================================================
+P12 | acce_c_st | greedy | 0.257205s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+ de de de de de cont de cont par de cont par de cont de cont par cont pa
+
+==========================================================================================
+P12 | acce_d | greedy | 0.235553s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+ de de de de de de de de de de cont pation de cont par et cont par et co
+
+==========================================================================================
+P01 | super_attention | sample | 0.288139s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+  ne griginré sement ide d'enn boutécent. pogstrénat on l  m'e éninhet d
+
+==========================================================================================
+P01 | super_finetuned | sample | 0.259920s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ soutern inré sement ide d'eln bouté ent. pogatrénat on l en eumenthet d
+
+==========================================================================================
+P01 | acce_c_emb | sample | 0.297552s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+  nutern in tes ver pas or pon le toc et. pogatrénat on l  m'e anirhet d
+
+==========================================================================================
+P01 | acce_c_st | sample | 0.320284s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+ soutern inré sement ide d'eln bout cest. pogatrénat on l  m'eumenthet d
+
+==========================================================================================
+P01 | acce_d | sample | 0.238823s
+[PROMPT]
+Dans ARCH, le rôle de Kan est de
+[RESPONSE]
+  ne griginré sement ideor pon le toc et. pogatrénat on l  m'e éninhet d
+
+==========================================================================================
+P02 | super_attention | sample | 0.274357s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ soutern in tes ver pas or pon le décent. pogstrénat on l  m'e éninhet d
+
+==========================================================================================
+P02 | super_finetuned | sample | 0.220822s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ soutern inme dement ide d'enn bout cest. pogatrénat on l en eumenthet d
+
+==========================================================================================
+P02 | acce_c_emb | sample | 0.295473s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ soutern in tes verutideor pon le de  et. pogatrénan enve en en et ret d
+
+==========================================================================================
+P02 | acce_c_st | sample | 0.314837s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ soutern inré sement ide d'enn bout cest. pogstrésan baul enge anirhet d
+
+==========================================================================================
+P02 | acce_d | sample | 0.244806s
+[PROMPT]
+Le dTokSpace permet de
+[RESPONSE]
+ soutern inré sement ide d'ennibe, co prevregatrésan baul enge anirhet d
+
+==========================================================================================
+P03 | super_attention | sample | 0.287974s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+  ne griginré sement ide d'enn boutuc et vregstrénat baul en eumenthet d
+
+==========================================================================================
+P03 | super_finetuned | sample | 0.223263s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ soutern inme dement ideor pont pations dvangatrésan baul en en et prode
+
+==========================================================================================
+P03 | acce_c_emb | sample | 0.311870s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+  ne griginré sement ide d'enne pations dvangatrésan enve en eumenthet d
+
+==========================================================================================
+P03 | acce_c_st | sample | 0.316205s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ soutern inré sement ideor pont pations dvangatrésan da l  m'e anirhet d
+
+==========================================================================================
+P03 | acce_d | sample | 0.235970s
+[PROMPT]
+Super Attention combine
+[RESPONSE]
+ soutern inme dement ideor pon le toc et vapgatréext baul enge anirhet d
+
+==========================================================================================
+P04 | super_attention | sample | 0.244780s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ souttriginré sement ide d'enn bout cest.
+   strénat on l  m'eusenthet d
+
+==========================================================================================
+P04 | super_finetuned | sample | 0.257939s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ souttriginré sement ide d'enn bout cest.
+   stréext baul enge anirhet d
+
+==========================================================================================
+P04 | acce_c_emb | sample | 0.342651s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ soutern in tes ver pas or pon le toc et. pogatrénan da l  m'e anirhet d
+
+==========================================================================================
+P04 | acce_c_st | sample | 0.307624s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ soutern ins prement ide d'enn bout cest. pogstrésan da l  m'e anirhet d
+
+==========================================================================================
+P04 | acce_d | sample | 0.231291s
+[PROMPT]
+Le mécanisme DperD
+[RESPONSE]
+ soutern ins prevent ide d'enn bout cest. pogatrésan da l  m'e anirhet d
+
+==========================================================================================
+P05 | super_attention | sample | 0.287288s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+  ne griginré sement ide d'enn bout cest. pogstrénat on l ce en et prode
+
+==========================================================================================
+P05 | super_finetuned | sample | 0.273615s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+  ne griginré sement ide d'eln boutécent.
+   stréext baul enge anirhet d
+
+==========================================================================================
+P05 | acce_c_emb | sample | 0.344821s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+  ne griginrées verutide d'eln en técest.vapgatréext on l en eumenthet d
+
+==========================================================================================
+P05 | acce_c_st | sample | 0.306139s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+  ne griginré sement ide d'eln bouté ent.
+    Cr nau baul enge anirhet d
+
+==========================================================================================
+P05 | acce_d | sample | 0.232058s
+[PROMPT]
+HLCTC-S sélectionne
+[RESPONSE]
+  ne griginré sement ideor pon le toc et. pogatrénat on l  m'e éninhet d
+
+==========================================================================================
+P06 | super_attention | sample | 0.266923s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ souttriginré sement ide d'ennibe, ce lodithestrent  baul enge senthet d
+
+==========================================================================================
+P06 | super_finetuned | sample | 0.252708s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ souttriginré sement ide d'ennibe, ce et. pogstrésan baul enge anirhet d
+
+==========================================================================================
+P06 | acce_c_emb | sample | 0.330400s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+  ne griginrées verutide d'eln en técent.
+- gatréext on l emptumenthe de
+
+==========================================================================================
+P06 | acce_c_st | sample | 0.397611s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ soutern inmentement ide d'eln pest. serdit gatréext baul enge anirhet d
+
+==========================================================================================
+P06 | acce_d | sample | 0.202315s
+[PROMPT]
+Une attention causale
+[RESPONSE]
+ soutern inme dement ideor pont pations dvangatréext baul enge anirhet d
+
+==========================================================================================
+P07 | super_attention | sample | 0.209513s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+  ne griginré sement ide d'enn bout cest. pogstrénat on l ce en et prode
+
+==========================================================================================
+P07 | super_finetuned | sample | 0.226476s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+  ne griginré sement ideor pon le décent. pogstrénat on l en eumenthet d
+
+==========================================================================================
+P07 | acce_c_emb | sample | 0.277507s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+  ne groginré sement ideor pon le de  et. pogatrénan enve en en et ret d
+
+==========================================================================================
+P07 | acce_c_st | sample | 0.301491s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+              sement ideor pont pations dvangatrent  baul en en et prode
+
+==========================================================================================
+P07 | acce_d | sample | 0.199638s
+[PROMPT]
+ARCH 1.0 utilise
+[RESPONSE]
+  ne griginré sement ideor pon le toc et vaugatrénat baul en en et prode
+
+==========================================================================================
+P08 | super_attention | sample | 0.244364s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ souttrinins prement ide d'enn bout cest. pogstrénat on l ce en et cet d
+
+==========================================================================================
+P08 | super_finetuned | sample | 0.216550s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ soutern inme dement ide d'enn bout cest. pogatrénat on l enge anirhet d
+
+==========================================================================================
+P08 | acce_c_emb | sample | 0.271692s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ souttriginré sementionsor pon le de  et.
+   stréext baul en eusenthet d
+
+==========================================================================================
+P08 | acce_c_st | sample | 0.267272s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ soutern ins prement ide d'enn bout cest. pogstrésan da l  m'e anirhet d
+
+==========================================================================================
+P08 | acce_d | sample | 0.219618s
+[PROMPT]
+La perplexité mesure
+[RESPONSE]
+ soutern inré sement ide d'enne pations dv pgétréext baul enge anirhet d
+
+==========================================================================================
+P09 | super_attention | sample | 0.241364s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+  ER1500 | ré sevent ide d'enn le décent. pogstrénat on l  m'e éninhet d
+
+==========================================================================================
+P09 | super_finetuned | sample | 0.261149s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+  ne griginré sement ide d'eln bouté ent. pogatrénat on l en eumenthet d
+
+==========================================================================================
+P09 | acce_c_emb | sample | 0.287631s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+  ER1500 | ré sevent idnor pon le | cest. rogstrénat on l  m'e énirhet d
+
+==========================================================================================
+P09 | acce_c_st | sample | 0.288359s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+  ne griginré sement ide d'enn bouté  et. pogstrénat baul enge menthet d
+
+==========================================================================================
+P09 | acce_d | sample | 0.230973s
+[PROMPT]
+In ARCH, the role of HLCTC is
+[RESPONSE]
+  ne griginré sement ideor pon le toc et. pogatréext baul enge anirhet d
+
+==========================================================================================
+P10 | super_attention | sample | 0.241564s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ soutern inme dement ide d'eln pest.  et vargatrénat baul en en et prode
+
+==========================================================================================
+P10 | super_finetuned | sample | 0.210022s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ soutern inré sement ideor pon le toc et vargatrénat baul en eumenthet d
+
+==========================================================================================
+P10 | acce_c_emb | sample | 0.303646s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ soutern inre sement ideor pon le toc et vargatrénan da l  m'e anirhet d
+
+==========================================================================================
+P10 | acce_c_st | sample | 0.306751s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ soutern inré sement ideor pont pations dvangatrésan da l  m'e anirhet d
+
+==========================================================================================
+P10 | acce_d | sample | 0.206108s
+[PROMPT]
+Dynamic token levels include
+[RESPONSE]
+ soutern inré sement ideor pon le toc et vargatréext baul enge anirhet d
+
+==========================================================================================
+P11 | super_attention | sample | 0.239387s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ soutern inme dement ide d'enn bout cest. pogstrénat on l  m'e éninhet d
+
+==========================================================================================
+P11 | super_finetuned | sample | 0.214822s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ sourern inré sement ide d'eln bout cest.
+   stréext baul enge anirhet d
+
+==========================================================================================
+P11 | acce_c_emb | sample | 0.315170s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ soutern inré sement ide d'eln en técent.
+   stréext on l  m'e anirhet d
+
+==========================================================================================
+P11 | acce_c_st | sample | 0.307837s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ sourern inré sement ide d'eln bout cest.
+    tréext baul enge anirhet d
+
+==========================================================================================
+P11 | acce_d | sample | 0.240854s
+[PROMPT]
+A causal attention mask prevents
+[RESPONSE]
+ soutern inré sement ide d'eln en técest. pogatrésan baul enge anirhet d
+
+==========================================================================================
+P12 | super_attention | sample | 0.217286s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+  ne griginré sement ide d'enn bout cest. pogstrénat on l  m'e éninhet d
+
+==========================================================================================
+P12 | super_finetuned | sample | 0.202320s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+  ER
+- noid_tes vent ide d'enn le décent. pogatrénat on l  m'e éninhet d
+
+==========================================================================================
+P12 | acce_c_emb | sample | 0.275595s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+  ER
+
+00 0761 2 ver 1 dnor pon le | ces dv dgatrénan en l        inhe de
+
+==========================================================================================
+P12 | acce_c_st | sample | 0.277369s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+  ne griginré sement ideor pon le décent. pogatrénat on l  m'eumenthet d
+
+==========================================================================================
+P12 | acce_d | sample | 0.262281s
+[PROMPT]
+The purpose of ACCE is
+[RESPONSE]
+  ER1500 0761 2 ver pas or pon le | ces dv dgatrée n da l  m'e énirhet d

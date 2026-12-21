@@ -1,0 +1,159 @@
+{
+  "config": {
+    "architecture": "ARCH-1.0/2.0 research hybrid",
+    "d_model": 64,
+    "context_window": 64,
+    "batch_size": 16,
+    "steps_per_phase": 200,
+    "learning_rate": 0.0003,
+    "seed": 20261218,
+    "device": "cpu",
+    "vocab_size": 154,
+    "training_documents": 125,
+    "validation_documents": 33,
+    "dtoken": "unicode character tokenizer + five causal levels",
+    "dtokspace_slots": 16,
+    "attention": "four-level hierarchical causal QKV + local Attention-Revers force field"
+  },
+  "best_val_ce": 2.5577492117881775,
+  "best_phase": 3,
+  "final_validation_ce_24_batches": 2.619386980930964,
+  "elapsed_seconds": 47.4909873008728,
+  "history": [
+    {
+      "phase": 1,
+      "step_in_phase": 40,
+      "global_step": 40,
+      "train_loss": 4.070230960845947,
+      "train_ce": 4.067933082580566,
+      "validation_ce": 3.933617442846298,
+      "lr": 0.0003
+    },
+    {
+      "phase": 1,
+      "step_in_phase": 80,
+      "global_step": 80,
+      "train_loss": 3.5287668704986572,
+      "train_ce": 3.527116298675537,
+      "validation_ce": 3.5428940057754517,
+      "lr": 0.0003
+    },
+    {
+      "phase": 1,
+      "step_in_phase": 120,
+      "global_step": 120,
+      "train_loss": 3.3073127269744873,
+      "train_ce": 3.305694103240967,
+      "validation_ce": 3.4073498249053955,
+      "lr": 0.0003
+    },
+    {
+      "phase": 1,
+      "step_in_phase": 160,
+      "global_step": 160,
+      "train_loss": 3.3048017024993896,
+      "train_ce": 3.3032162189483643,
+      "validation_ce": 3.2953653037548065,
+      "lr": 0.0003
+    },
+    {
+      "phase": 1,
+      "step_in_phase": 200,
+      "global_step": 200,
+      "train_loss": 3.1885461807250977,
+      "train_ce": 3.1869125366210938,
+      "validation_ce": 3.2452722787857056,
+      "lr": 0.0003
+    },
+    {
+      "phase": 2,
+      "step_in_phase": 40,
+      "global_step": 240,
+      "train_loss": 2.978114128112793,
+      "train_ce": 2.976378917694092,
+      "validation_ce": 3.128877967596054,
+      "lr": 0.0003
+    },
+    {
+      "phase": 2,
+      "step_in_phase": 80,
+      "global_step": 280,
+      "train_loss": 3.015425443649292,
+      "train_ce": 3.0137298107147217,
+      "validation_ce": 3.0159505009651184,
+      "lr": 0.0003
+    },
+    {
+      "phase": 2,
+      "step_in_phase": 120,
+      "global_step": 320,
+      "train_loss": 2.7553043365478516,
+      "train_ce": 2.7535557746887207,
+      "validation_ce": 2.859015643596649,
+      "lr": 0.0003
+    },
+    {
+      "phase": 2,
+      "step_in_phase": 160,
+      "global_step": 360,
+      "train_loss": 2.9788880348205566,
+      "train_ce": 2.977139472961426,
+      "validation_ce": 2.824794441461563,
+      "lr": 0.0003
+    },
+    {
+      "phase": 2,
+      "step_in_phase": 200,
+      "global_step": 400,
+      "train_loss": 2.833556890487671,
+      "train_ce": 2.831920862197876,
+      "validation_ce": 2.8021950125694275,
+      "lr": 0.0003
+    },
+    {
+      "phase": 3,
+      "step_in_phase": 40,
+      "global_step": 440,
+      "train_loss": 2.7618730068206787,
+      "train_ce": 2.7602648735046387,
+      "validation_ce": 2.7526349127292633,
+      "lr": 0.0003
+    },
+    {
+      "phase": 3,
+      "step_in_phase": 80,
+      "global_step": 480,
+      "train_loss": 2.7216806411743164,
+      "train_ce": 2.72012996673584,
+      "validation_ce": 2.777320444583893,
+      "lr": 0.0003
+    },
+    {
+      "phase": 3,
+      "step_in_phase": 120,
+      "global_step": 520,
+      "train_loss": 2.5225322246551514,
+      "train_ce": 2.5210201740264893,
+      "validation_ce": 2.6540304124355316,
+      "lr": 0.0003
+    },
+    {
+      "phase": 3,
+      "step_in_phase": 160,
+      "global_step": 560,
+      "train_loss": 2.6160061359405518,
+      "train_ce": 2.6145715713500977,
+      "validation_ce": 2.6200917661190033,
+      "lr": 0.0003
+    },
+    {
+      "phase": 3,
+      "step_in_phase": 200,
+      "global_step": 600,
+      "train_loss": 2.6734280586242676,
+      "train_ce": 2.6720221042633057,
+      "validation_ce": 2.5577492117881775,
+      "lr": 0.0003
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "evaluation": "locked internal document holdout sampled once after training",
+  "holdout_documents": 22,
+  "generation_cases": 66,
+  "holdout_next_character_cross_entropy_64x16_batches": 2.668962422758341,
+  "holdout_perplexity": 14.424995422363281,
+  "generation_total_new_tokens": 8448,
+  "generation_elapsed_seconds": 14.90400369300005,
+  "generation_tokens_per_second": 566.8275568106418,
+  "generation_mean_new_chars_per_prompt": 128.0,
+  "checkpoint_best_validation_ce": 2.5577492117881775,
+  "checkpoint_best_phase": 3,
+  "checkpoint_global_step": 600,
+  "parameters": 151182,
+  "device": "CPU",
+  "ood_test": "not run: 76-document OOD file absent from supplied archive"
+}

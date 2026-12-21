@@ -1,0 +1,8 @@
+{
+  "test": "chat interface smoke test (not part of locked holdout set)",
+  "prompt": "Explique le rôle de dTokSpace.",
+  "response": "af rois gAet_trols dente cénentesstoution stristiosify qucine ss de vennes dus temes enctursestur corn sint sont tonslattue de res de patintien sonserséras. po",
+  "response_characters": 159,
+  "model_checkpoint_sha256": "76cbf7d716cc20b3484820240643c328a7aab9a236d63160db1ca43ce46e740d",
+  "result": "UI callable; generation returned text, but output is not semantically reliable"
+}

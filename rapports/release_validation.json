@@ -1,0 +1,18 @@
+{
+  "release": "ARCH_1_0_ACCE_RELEASE",
+  "status": "PASS",
+  "manifest_entries_before_validation_record": 263,
+  "zip_archives_crc_checked": 1,
+  "model_parameter_counts": {
+    "super_attention": 151182,
+    "super_finetuned": 151182,
+    "acce_c_emb": 145110,
+    "acce_c_st": 145110,
+    "acce_d": 102030
+  },
+  "prompt_response_records": 120,
+  "automated_tests_passed": 17,
+  "automated_tests_total": 17,
+  "base_checkpoint_sha256": "76cbf7d716cc20b3484820240643c328a7aab9a236d63160db1ca43ce46e740d",
+  "note": "Verification was performed on this release directory after extracting the source archive. The final ZIP is separately tested after creation and extraction."
+}

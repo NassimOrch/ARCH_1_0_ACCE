@@ -1,0 +1,62 @@
+[
+  {
+    "id": "P01",
+    "language": "fr",
+    "prompt": "Dans ARCH, le rôle de Kan est de"
+  },
+  {
+    "id": "P02",
+    "language": "fr",
+    "prompt": "Le dTokSpace permet de"
+  },
+  {
+    "id": "P03",
+    "language": "fr",
+    "prompt": "Super Attention combine"
+  },
+  {
+    "id": "P04",
+    "language": "fr",
+    "prompt": "Le mécanisme DperD"
+  },
+  {
+    "id": "P05",
+    "language": "fr",
+    "prompt": "HLCTC-S sélectionne"
+  },
+  {
+    "id": "P06",
+    "language": "fr",
+    "prompt": "Une attention causale"
+  },
+  {
+    "id": "P07",
+    "language": "fr",
+    "prompt": "ARCH 1.0 utilise"
+  },
+  {
+    "id": "P08",
+    "language": "fr",
+    "prompt": "La perplexité mesure"
+  },
+  {
+    "id": "P09",
+    "language": "en",
+    "prompt": "In ARCH, the role of HLCTC is"
+  },
+  {
+    "id": "P10",
+    "language": "en",
+    "prompt": "Dynamic token levels include"
+  },
+  {
+    "id": "P11",
+    "language": "en",
+    "prompt": "A causal attention mask prevents"
+  },
+  {
+    "id": "P12",
+    "language": "en",
+    "prompt": "The purpose of ACCE is"
+  }
+]

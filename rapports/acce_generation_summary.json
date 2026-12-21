@@ -1,0 +1,88 @@
+{
+  "prompt_count": 12,
+  "languages": {
+    "fr": 8,
+    "en": 4
+  },
+  "models": [
+    "super_attention",
+    "super_finetuned",
+    "acce_c_emb",
+    "acce_c_st",
+    "acce_d"
+  ],
+  "decoding_modes": [
+    "greedy",
+    "sample"
+  ],
+  "outputs": 120,
+  "outputs_per_model": {
+    "super_attention": 24,
+    "super_finetuned": 24,
+    "acce_c_emb": 24,
+    "acce_c_st": 24,
+    "acce_d": 24
+  },
+  "outputs_per_mode": {
+    "greedy": 60,
+    "sample": 60
+  },
+  "max_new_tokens": 72,
+  "checkpoint_hashes_verified": true,
+  "latency_by_mode_model": {
+    "greedy": {
+      "super_attention": {
+        "mean_seconds": 0.25167348100000214,
+        "median_seconds": 0.2549797350000347,
+        "total_seconds": 3.020081772000026
+      },
+      "super_finetuned": {
+        "mean_seconds": 0.23252316191666486,
+        "median_seconds": 0.2241958554999428,
+        "total_seconds": 2.7902779429999782
+      },
+      "acce_c_emb": {
+        "mean_seconds": 0.3009016345833402,
+        "median_seconds": 0.2943427599999495,
+        "total_seconds": 3.610819615000082
+      },
+      "acce_c_st": {
+        "mean_seconds": 0.2861685477499994,
+        "median_seconds": 0.2847455119999722,
+        "total_seconds": 3.434022572999993
+      },
+      "acce_d": {
+        "mean_seconds": 0.22634825533332523,
+        "median_seconds": 0.2298467569999616,
+        "total_seconds": 2.7161790639999026
+      }
+    },
+    "sample": {
+      "super_attention": {
+        "mean_seconds": 0.25357824583332916,
+        "median_seconds": 0.24457172550000905,
+        "total_seconds": 3.04293894999995
+      },
+      "super_finetuned": {
+        "mean_seconds": 0.23496707508332784,
+        "median_seconds": 0.22486943650000057,
+        "total_seconds": 2.819604900999934
+      },
+      "acce_c_emb": {
+        "mean_seconds": 0.30450051333330447,
+        "median_seconds": 0.3005989219999492,
+        "total_seconds": 3.6540061599996534
+      },
+      "acce_c_st": {
+        "mean_seconds": 0.30931489475002155,
+        "median_seconds": 0.30718728149997787,
+        "total_seconds": 3.711778737000259
+      },
+      "acce_d": {
+        "mean_seconds": 0.22872776100000655,
+        "median_seconds": 0.23167444949999094,
+        "total_seconds": 2.7447331320000785
+      }
+    }
+  }
+}

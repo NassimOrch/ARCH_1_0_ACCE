@@ -1,0 +1,22 @@
+{
+  "source_train_documents": 147,
+  "fit_documents": 125,
+  "internal_holdout_documents": 22,
+  "source_validation_documents": 33,
+  "fit_unique_sha256": 125,
+  "holdout_unique_sha256": 22,
+  "validation_unique_sha256": 33,
+  "overlap_fit_holdout": 0,
+  "overlap_fit_validation": 0,
+  "overlap_holdout_validation": 0,
+  "checks": "PASS",
+  "ood_76_document_file": "ABSENT from supplied archives; not evaluated",
+  "files": {
+    "source_validation.jsonl": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805",
+    "source_train.jsonl": "93798cde03b5805ca0cc925c69c8af1064ed05a935bbde8bb51e8eb281cbc0e3",
+    "splits.json": "7f930d74e31f451376b6b104edfebf9fefe5f8cee93f9cec733ccdc0324d4dec",
+    "holdout_internal.jsonl": "a2fcb96581c9a39dbe302f88705f0bca6e0e41cf92d8acb140d1706ab71f2624",
+    "validation.jsonl": "f9584c742db849a15cb83619e9a126ac72136023cd785d101515f17edfb7c805",
+    "train.jsonl": "24bf8fd9de268af08a1ca5a932bf0139055384795980d437cd17e0c9f28a3233"
+  }
+}

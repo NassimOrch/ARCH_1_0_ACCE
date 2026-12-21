@@ -1,0 +1,10 @@
+{
+  "prompt_id": "CHAT_SMOKE_01",
+  "model": "acce_c_st",
+  "prompt": "Dans ARCH, le rôle de Kan est de",
+  "response": " cont de cont de cont par cont par cont de cont par et cont par cont par et cont par et cont par\n",
+  "checkpoint_sha256": "4990a9ef7de50fc8e66a1dfc1d33f0046a0574698a4d7029ed992b54d0e94ad6",
+  "mode": "greedy",
+  "entrypoint": "scripts/chat_acce.py",
+  "note": "Single CLI smoke test; separate from the 120 fixed-suite prompt/response records."
+}

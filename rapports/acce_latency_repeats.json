@@ -1,0 +1,139 @@
+{
+  "device": "CPU",
+  "threads": 2,
+  "batch": 1,
+  "sequence": 64,
+  "scope": "full ARCHModel forward, not only attention kernel",
+  "results": {
+    "super_attention": {
+      "checkpoint_sha256": "76cbf7d716cc20b3484820240643c328a7aab9a236d63160db1ca43ce46e740d",
+      "rounds": [
+        {
+          "median_ms": 3.660178000018277,
+          "mean_ms": 4.07182020000505,
+          "p90_ms": 5.295999000054508
+        },
+        {
+          "median_ms": 3.4259840000459008,
+          "mean_ms": 3.3516957999893293,
+          "p90_ms": 3.680583999994269
+        },
+        {
+          "median_ms": 3.6303499999803535,
+          "mean_ms": 3.7010413249902285,
+          "p90_ms": 3.9089790000161884
+        }
+      ],
+      "median_of_round_medians_ms": 3.6303499999803535,
+      "min_round_median_ms": 3.4259840000459008,
+      "max_round_median_ms": 3.660178000018277,
+      "rounds_count": 3,
+      "warmups_per_round": 8,
+      "repeats_per_round": 40
+    },
+    "super_finetuned": {
+      "checkpoint_sha256": "82b5320c324643a32033fda227a8da8e6ff94fa9341fd4e34f380285576e5518",
+      "rounds": [
+        {
+          "median_ms": 3.749815499986653,
+          "mean_ms": 4.164861574986389,
+          "p90_ms": 5.058169999983875
+        },
+        {
+          "median_ms": 3.8097235000122964,
+          "mean_ms": 4.022210724991737,
+          "p90_ms": 4.930170999841721
+        },
+        {
+          "median_ms": 3.894228000149269,
+          "mean_ms": 3.9480369499869994,
+          "p90_ms": 4.493099000001166
+        }
+      ],
+      "median_of_round_medians_ms": 3.8097235000122964,
+      "min_round_median_ms": 3.749815499986653,
+      "max_round_median_ms": 3.894228000149269,
+      "rounds_count": 3,
+      "warmups_per_round": 8,
+      "repeats_per_round": 40
+    },
+    "acce_c_emb": {
+      "checkpoint_sha256": "ad9ffc204acd22419ea476b367149588047ead91d2b2b023166f141fbf862f4c",
+      "rounds": [
+        {
+          "median_ms": 5.781104999982745,
+          "mean_ms": 7.375374274988644,
+          "p90_ms": 11.462508000022353
+        },
+        {
+          "median_ms": 5.741481999962161,
+          "mean_ms": 5.947777524988851,
+          "p90_ms": 7.211029000018243
+        },
+        {
+          "median_ms": 4.58436399992479,
+          "mean_ms": 4.7174763749978865,
+          "p90_ms": 5.4348460000710475
+        }
+      ],
+      "median_of_round_medians_ms": 5.741481999962161,
+      "min_round_median_ms": 4.58436399992479,
+      "max_round_median_ms": 5.781104999982745,
+      "rounds_count": 3,
+      "warmups_per_round": 8,
+      "repeats_per_round": 40
+    },
+    "acce_c_st": {
+      "checkpoint_sha256": "4990a9ef7de50fc8e66a1dfc1d33f0046a0574698a4d7029ed992b54d0e94ad6",
+      "rounds": [
+        {
+          "median_ms": 4.838437999978851,
+          "mean_ms": 5.041213699968239,
+          "p90_ms": 5.722960000184685
+        },
+        {
+          "median_ms": 4.311863500106483,
+          "mean_ms": 4.633221399984677,
+          "p90_ms": 5.929272000003039
+        },
+        {
+          "median_ms": 4.08522999998695,
+          "mean_ms": 4.2429142249829965,
+          "p90_ms": 4.933758000106536
+        }
+      ],
+      "median_of_round_medians_ms": 4.311863500106483,
+      "min_round_median_ms": 4.08522999998695,
+      "max_round_median_ms": 4.838437999978851,
+      "rounds_count": 3,
+      "warmups_per_round": 8,
+      "repeats_per_round": 40
+    },
+    "acce_d": {
+      "checkpoint_sha256": "c8bafc871a1279c221c49825ef790f2f7fff6205584205904dab2d8991509388",
+      "rounds": [
+        {
+          "median_ms": 2.751387499984048,
+          "mean_ms": 4.682017474988243,
+          "p90_ms": 3.9797449999241508
+        },
+        {
+          "median_ms": 2.9609714999878634,
+          "mean_ms": 2.9264127000203644,
+          "p90_ms": 3.304952000007688
+        },
+        {
+          "median_ms": 3.2795500000020184,
+          "mean_ms": 3.2509208499845954,
+          "p90_ms": 3.428213000006508
+        }
+      ],
+      "median_of_round_medians_ms": 2.9609714999878634,
+      "min_round_median_ms": 2.751387499984048,
+      "max_round_median_ms": 3.2795500000020184,
+      "rounds_count": 3,
+      "warmups_per_round": 8,
+      "repeats_per_round": 40
+    }
+  }
+}

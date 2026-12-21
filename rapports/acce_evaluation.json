@@ -1,0 +1,139 @@
+{
+  "task": "ARCH-1.0 fallback with ACCE integration",
+  "date": "2026-12-20",
+  "device": "CPU",
+  "threads": 2,
+  "base_checkpoint_sha256": "76cbf7d716cc20b3484820240643c328a7aab9a236d63160db1ca43ce46e740d",
+  "note_holdout": "The 22-document internal holdout had already been evaluated in the supplied ARCH-1.0 release. The results below are reused diagnostics, not an untouched sealed test and were not used for selection.",
+  "model_metrics": {
+    "super_attention": {
+      "parameters": 151182,
+      "validation": {
+        "cross_entropy": 2.597056332975626,
+        "perplexity": 13.424164772033691,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "holdout_internal_reused_diagnostic": {
+        "cross_entropy": 2.671299248933792,
+        "perplexity": 14.458742141723633,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "latency": {
+        "median_forward_ms": 2.933979999966141,
+        "mean_forward_ms": 3.1023741250066905,
+        "p90_forward_ms": 3.346730999965075,
+        "repeats": 40,
+        "batch": 1,
+        "sequence": 64
+      }
+    },
+    "super_finetuned": {
+      "parameters": 151182,
+      "validation": {
+        "cross_entropy": 2.591234616935253,
+        "perplexity": 13.346240043640137,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "holdout_internal_reused_diagnostic": {
+        "cross_entropy": 2.665318127721548,
+        "perplexity": 14.372519493103027,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "latency": {
+        "median_forward_ms": 3.4070939999537586,
+        "mean_forward_ms": 3.232941499976505,
+        "p90_forward_ms": 3.47724800008109,
+        "repeats": 40,
+        "batch": 1,
+        "sequence": 64
+      }
+    },
+    "acce_c_emb": {
+      "parameters": 145110,
+      "validation": {
+        "cross_entropy": 2.6135218180716038,
+        "perplexity": 13.647028923034668,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "holdout_internal_reused_diagnostic": {
+        "cross_entropy": 2.6895812898874283,
+        "perplexity": 14.725510597229004,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "latency": {
+        "median_forward_ms": 3.872241500062046,
+        "mean_forward_ms": 3.8767739749971497,
+        "p90_forward_ms": 4.155468999897494,
+        "repeats": 40,
+        "batch": 1,
+        "sequence": 64
+      }
+    },
+    "acce_c_st": {
+      "parameters": 145110,
+      "validation": {
+        "cross_entropy": 2.596016213297844,
+        "perplexity": 13.410207748413086,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "holdout_internal_reused_diagnostic": {
+        "cross_entropy": 2.6696187742054462,
+        "perplexity": 14.434466361999512,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "latency": {
+        "median_forward_ms": 3.957953000053749,
+        "mean_forward_ms": 4.100925325002436,
+        "p90_forward_ms": 4.87114899988228,
+        "repeats": 40,
+        "batch": 1,
+        "sequence": 64
+      }
+    },
+    "acce_d": {
+      "parameters": 102030,
+      "validation": {
+        "cross_entropy": 2.609730329364538,
+        "perplexity": 13.595382690429688,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "holdout_internal_reused_diagnostic": {
+        "cross_entropy": 2.6830131597816944,
+        "perplexity": 14.629107475280762,
+        "batches": 64,
+        "target_characters": 49152
+      },
+      "latency": {
+        "median_forward_ms": 3.1476660001317214,
+        "mean_forward_ms": 3.2031974499830085,
+        "p90_forward_ms": 3.4936749998450978,
+        "repeats": 40,
+        "batch": 1,
+        "sequence": 64
+      }
+    }
+  },
+  "generation_config": {
+    "max_new_tokens": 96,
+    "sample": {
+      "temperature": 0.85,
+      "top_k": 24,
+      "seed": 987654321
+    },
+    "greedy": {
+      "sample": false
+    },
+    "threads": 2
+  },
+  "prompt_generation_records": 120,
+  "prompt_generation_note": "Individual actual generations are stored under reports/prompt_responses/{greedy,sample}; consolidated JSONL/CSV/TXT hashes are checked in the release verifier."
+}

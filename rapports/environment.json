@@ -1,0 +1,10 @@
+{
+  "runtime_platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "torch_cuda_available": false,
+  "gradio": "6.5.1",
+  "cpu_logical_count": 3,
+  "device_used": "CPU",
+  "model_parameters": 151182
+}
