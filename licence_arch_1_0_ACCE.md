@@ -1,1092 +1,1616 @@
+# PUBLIC INTELLECTUAL PROPERTY AND TECHNOLOGY
+# LICENSING TERMS
 
+## ARCH 1.0 + ACCE
+## PUBLIC COMMERCIAL LICENSE
+## ARCH-ACCE-01 — PUBLIC EDITION 1.1
 
+Copyright (c) 2025-2026 Bensalem Nassim
 
+Publication Date: December 22, 2026
 
-
-# PUBLIC INTELLECTUAL PROPERTY AND TECHNOLOGY LICENSING TERMS
-
-## ARCH 1.0 + ACCE — PUBLIC COMMERCIAL LICENCE
-
-**PUBLIC STANDARD TERMS — ZERO LICENCE FEE FOR PERMITTED COMMERCIAL EXPLOITATION STRICTLY BELOW ONE SHARED USD 200,000 ROLLING TWELVE-MONTH THRESHOLD. PRIOR INDIVIDUAL WRITTEN AGREEMENT SIGNED BY BOTH PARTIES REQUIRED.**
-
-License ID: ARCH-ACCE-01
-Licensed Package: ARCH 1.0 + ACCE
-Licence Version: Public Edition 1.0
-Publication Date: 21 December 2026
-Licensor and Sole Author: BENSALEM NASSIM
-Licensing Contact: nassimbensalem42@gmail.com
-
----
-
-## IMPORTANT PUBLICATION NOTICE
-
-This document establishes the public standard licensing terms for the ARCH 1.0 + ACCE technology package.
-
-It is an unsigned public standard-terms document. It is not an executed licence agreement and does not independently grant a licence to an unidentified person or organization.
-
-A separate individualized written agreement identifying the Licensee and signed by both parties is mandatory before any use requiring permission under this licence may begin.
-
-The commercial threshold is ONE shared aggregate threshold of USD 200,000 in any rolling twelve-month period.
-
-It is not a separate threshold for ARCH, ACCE-C, ACCE-D, individual model checkpoints, companies, products, subsidiaries, affiliates, or projects.
-
-The licence fee for permitted commercial exploitation strictly below the threshold is USD 0.
-
-At USD 200,000 exactly, the threshold is reached. Further commercial exploitation requires a new written agreement signed by Bensalem Nassim.
-
-No automatic paid licence, royalty rate, or revenue-sharing arrangement is created by this document.
-
----
-
-# 1. PARTIES AND PUBLIC STATUS
-
-## 1.1. Licensor
-
-The Licensor and sole author identified for this licensing offer is:
-
-**BENSALEM NASSIM**
+Licensor and Author:
+BENSALEM NASSIM
 
 Country: Algeria
+Contact: nassimbensalem42@gmail.com
 
-Licensing and formal notice email:
+============================================================
+IMPORTANT PUBLICATION NOTICE
+============================================================
+
+This document establishes the public standard terms
+for the ARCH 1.0 + ACCE technology package.
+
+It is an unsigned public standard-terms document.
+
+It does not independently grant a license to an
+unidentified person or organization.
+
+A separate individualized written agreement,
+identifying the Licensee and signed by both parties,
+is mandatory before any use requiring permission
+under this License may begin.
+
+The commercial threshold is:
+
+USD 1,000,000
+
+of Covered Revenue during any rolling
+twelve-month period.
+
+The threshold is one shared aggregate limit.
+
+It is not multiplied by the number of:
+
+- ARCH components;
+- ACCE components;
+- products;
+- models;
+- checkpoints;
+- companies;
+- affiliates;
+- subsidiaries;
+- territories;
+- users;
+- projects;
+- commercial distribution channels.
+
+The License fee for authorized commercial
+exploitation strictly below the threshold is:
+
+USD 0.
+
+At exactly USD 1,000,000, the threshold
+is reached.
+
+Further commercial exploitation requires
+a separate written agreement signed by
+both parties.
+
+No automatic paid license, royalty rate
+or revenue-sharing arrangement is created.
+
+============================================================
+ARTICLE 1 — PARTIES AND PUBLIC STATUS
+============================================================
+
+1.1. Licensor
+
+The Licensor is:
+
+BENSALEM NASSIM
+Algeria
 nassimbensalem42@gmail.com
 
-The Licensor represents that he is the original author and/or creator of the materials he personally developed and that he owns or controls, or is legally authorized to license, the rights expressly granted under this Agreement.
+The Licensor represents that he owns or controls,
+or is legally authorized to license, the rights
+expressly granted in this Agreement.
 
-This representation is limited to rights actually owned or controlled by the Licensor.
+This representation is limited to rights actually
+owned or controlled by the Licensor.
 
-## 1.2. Licensee
+1.2. Licensee
 
-The Licensee is the individual or legal entity identified in the individualized agreement signed by both parties.
+The Licensee is the natural person or legal entity
+identified in the individualized agreement.
 
 The Licensee must provide:
 
-- Full legal name.
-- Legal form and registration number, where applicable.
-- Registered or residential address.
-- Country of residence or incorporation.
-- Authorized representative, if applicable.
-- Contact email for contractual notices.
-- Identification of the Licensed Package and intended use.
+- full legal name;
+- legal form;
+- registration number, if applicable;
+- registered or residential address;
+- country of incorporation or residence;
+- authorized representative;
+- notice email;
+- exact Licensed Package;
+- intended commercial activities.
 
-Anonymous commercial licensing is not provided under this standard agreement.
+Anonymous commercial licensing is not provided.
 
-## 1.3. Public nature of this document
+1.3. Public status
 
-This publication is intended to make the standard licensing conditions publicly accessible.
+Publication, downloading, reading, receiving
+or redistributing this unsigned document does
+not itself constitute acceptance.
 
-It does not identify a future Licensee and does not contain the parties' execution signatures.
+1.4. Individualized agreement
 
-Publication, downloading, reading, receiving, or redistributing this unsigned standard-terms document does not itself constitute acceptance of a licence.
+Before any use requiring permission, the parties
+must execute an individualized agreement.
 
-## 1.4. Individualized agreement
+It must:
 
-Any person or organization seeking licence rights must contact:
+(a) identify both parties;
+(b) identify ARCH-ACCE-01 and its version;
+(c) identify the exact package;
+(d) incorporate this License;
+(e) identify amendments;
+(f) contain both parties' signatures.
 
-nassimbensalem42@gmail.com
+1.5. Effective Date
 
-The individualized agreement must:
+The Effective Date is the date of the last
+signature, unless a later date is expressly
+specified.
 
-1. Identify both contracting parties.
-2. Identify this License ID and version.
-3. Identify the exact Licensed Package.
-4. Incorporate this public document.
-5. Identify any agreed amendments.
-6. Include the signatures of both parties.
+No rights under this Agreement begin before
+the Effective Date.
 
-## 1.5. Effective Date
+============================================================
+ARTICLE 2 — PURPOSE AND LICENSED PACKAGE
+============================================================
 
-The Effective Date is the date of the last signature on the individualized agreement, unless that agreement specifies a later date.
+2.1. Purpose
 
-No licence rights under this Agreement begin before the Effective Date.
+This Agreement authorizes the access, study,
+implementation, modification, development,
+training, deployment, redistribution and
+commercial exploitation of the combined
+ARCH 1.0 + ACCE technology package.
 
----
+2.2. Licensed Package
 
-# 2. PURPOSE AND SCOPE OF THE LICENCE
+The Licensed Package consists of:
 
-## 2.1. Purpose
+A. ARCH_1_0_ACCE_RELEASE.zip
 
-This Agreement establishes the conditions under which the Licensee may access, study, implement, modify, develop, train, deploy, distribute, and commercially exploit the ARCH 1.0 + ACCE technology package.
+Including, to the extent of rights controlled
+by the Licensor:
 
-The purpose is to permit commercial adoption and development under a zero-licence-fee arrangement while aggregate Covered Revenue remains strictly below USD 200,000 in any rolling twelve-month period.
+- ARCH 1.0 research model;
+- original ARCH source code;
+- original model checkpoints;
+- tokenizer;
+- configurations;
+- training materials;
+- evaluation materials;
+- tests;
+- scripts;
+- documentation;
+- integrated ACCE components;
+- derivative materials contained in the archive.
 
-## 2.2. Licensed Package
+B. ACCE_IMPLEMENTATION_KIT.zip
 
-The Licensed Package comprises the following two exact software distributions:
+Including, to the extent of rights controlled
+by the Licensor:
 
-**A. ARCH_1_0_ACCE_RELEASE.zip**
+- ACCE-C reference implementation;
+- ACCE-D reference implementation;
+- correction mechanisms;
+- distributed attention mechanisms;
+- calibration functions;
+- distillation mechanisms;
+- teacher-residual mechanisms;
+- tests;
+- synthetic benchmarks;
+- configurations;
+- scripts;
+- technical documentation.
 
-The ARCH 1.0 research model integrated with ACCE, including the source code, model checkpoints, tokenizer, configurations, training and evaluation materials, tests, scripts, documentation, and other files contained in the identified release archive.
+The exact archive identities are established
+in Schedule D.
 
-**B. ACCE_IMPLEMENTATION_KIT.zip**
+2.3. Scope of ACCE
 
-The ACCE reference implementation package, including ACCE-C, ACCE-D, correction and distillation mechanisms, calibration functions, tests, synthetic benchmarks, scripts, configurations, and technical documentation.
+ACCE-C and ACCE-D are expressly included.
 
-The exact package identities are specified in Schedule D.
+The commercial authorization also covers
+the ACCE implementation kit when used
+independently of the complete ARCH model,
+provided the use remains within the rights
+and scope of this Agreement.
 
-## 2.3. Theoretical and technical materials
+2.4. No future versions
 
-The Licensed Package includes the ARCH source-derived materials actually contained in the identified release, including the included ARCH 1.0 and ARCH 2.0 technical source documents and their associated descriptions.
+New ARCH generations, new ACCE implementations,
+new research packages, future patents and
+additional model distributions are excluded
+unless incorporated by written amendment
+signed by both parties.
 
-The scope also includes the ACCE implementation and documentation contained in the two archives.
+2.5. Theoretical mechanisms
 
-A later edition, separate source archive, new architecture, additional model, or future implementation is not automatically included.
+The inclusion of a theoretical mechanism does
+not establish that it is implemented, validated,
+independently tested or operational in the
+delivered model.
 
-## 2.4. Licensed subject matter
+============================================================
+ARTICLE 3 — LICENSED TECHNOLOGY
+============================================================
 
-Subject to the ownership and legal limitations in this Agreement, the Licensed subject matter includes:
+Subject to the ownership and legal limitations
+of this Agreement, the Licensed Technology
+includes:
 
-### A. ARCH architecture and representations
+A. ARCH architecture and representations
 
-- ARCH architecture and associated model structures.
-- Kan framework and associated representations.
-- Dynamic Token and DToken mechanisms.
-- CHAR, ST, EMB, HME, SHMEF and META representations.
-- HMCTC-char, HMCTC-st and HMCTC-emb.
-- HLCTC and its associated selection and weighting mechanisms.
-- dTokSpace and associated codebook mechanisms.
-- Dynamic token composition and hierarchical representation.
-- Meta-Space and associated mechanisms.
+- ARCH architecture;
+- Kan framework;
+- Dynamic Token and DToken;
+- CHAR, ST, EMB, HME, SHMEF and META;
+- HMCTC-char, HMCTC-st and HMCTC-emb;
+- HLCTC;
+- dTokSpace;
+- dynamic token composition;
+- hierarchical representations;
+- Meta-Space.
 
-### B. Attention and contextual processing
+B. Attention and contextual processing
 
-- SuperAttention and Super-Attention.
-- ACCE-C and ACCE-D.
-- ACCECorrectionAttention.
-- ACCEDistributedHeads.
-- Attention-Revers / Attention Reversée.
-- Contextual cords and associated competition.
-- Causal correction fields.
-- Distributed attention-head allocation.
-- Residual correction and aggregation.
-- Confidence and uncertainty gates.
-- Teacher-residual distillation.
-- Gate calibration and associated loss mechanisms.
+- SuperAttention;
+- ACCE-C;
+- ACCE-D;
+- ACCECorrectionAttention;
+- ACCEDistributedHeads;
+- Attention-Revers;
+- contextual cords;
+- causal correction fields;
+- distributed attention allocation;
+- residual correction and aggregation;
+- confidence and uncertainty gates;
+- teacher-residual distillation;
+- gate calibration.
 
-### C. CordeDLia and dynamic structures
+C. Dynamic structures
 
-- CordeDLia and associated cord representations.
-- Position, orientation, tension, colour and heat fields.
-- CCM and CRC.
-- Attraction, resonance, tension and competition.
-- Local contextual pre-alignment.
-- DperD and latent block selection.
-- Associated dynamic topological and contextual relationships.
+- CordeDLia;
+- position, orientation, tension, colour
+  and heat fields;
+- CCM and CRC;
+- attraction, resonance and competition;
+- local contextual pre-alignment;
+- DperD;
+- latent block selection.
 
-### D. Memory and representation
+D. Memory and representation
 
-- MPS-ADN and its implemented reference mechanisms.
-- Quantized latent projections.
-- Latent reconstruction.
-- Memory-related representation and compression mechanisms.
-- ADN-related mechanisms contained in the Licensed Materials.
+- MPS-ADN;
+- quantized latent projections;
+- latent reconstruction;
+- memory-related mechanisms;
+- ADN-related mechanisms included in the
+  Licensed Materials.
 
-### E. Safety and integrity
+E. Safety and integrity
 
-- NUCLEUS-6 components included in the release.
-- Local integrity verification.
-- SHA-256 fingerprinting and provenance records.
-- Hash-chain logging.
-- Local sandbox and input-validation mechanisms.
-- Numerical and tensor integrity checks.
+- NUCLEUS-6 components included in the release;
+- local integrity verification;
+- SHA-256 fingerprinting;
+- provenance records;
+- hash-chain logging;
+- local sandbox mechanisms;
+- input validation;
+- numerical and tensor integrity checks.
 
-### F. Software and model assets
+F. Software and assets
 
-- Python source code.
-- ACCE modules.
-- ARCH modules.
-- Training scripts.
-- Evaluation scripts.
-- Automated tests.
-- Model checkpoints and weights.
-- Tokenizer and vocabulary assets.
-- Model configurations.
-- Documentation and implementation examples.
-- Derivative software and model adaptations incorporating Licensed Technology.
+- Python source code;
+- ARCH modules;
+- ACCE modules;
+- training scripts;
+- evaluation scripts;
+- tests;
+- model checkpoints;
+- weights;
+- tokenizer;
+- configurations;
+- documentation;
+- implementation examples;
+- derivatives and adaptations.
 
-The inclusion of a theoretical mechanism does not represent that it is implemented, validated, independently tested, patentable, or operational in the delivered model.
+Only materials and rights actually controlled
+by the Licensor are licensed.
 
----
+============================================================
+ARTICLE 4 — DEFINITIONS
+============================================================
 
-# 3. DEFINITIONS
+4.1. Licensed Materials
 
-For this Agreement:
+The exact files, source code, documentation,
+checkpoints, configurations and other materials
+identified in Schedule D.
 
-**3.1. Licensed Materials**
+4.2. Licensed Technology
 
-Means the exact files, documents, code, checkpoints, weights, configurations, datasets authored or lawfully controlled by Licensor, and documentation identified in Schedule D and contained in the Licensed Package.
+The ARCH and ACCE mechanisms, architectures,
+implementations, workflows and other subject
+matter identified in this Agreement, solely
+to the extent the Licensor owns, controls or
+is legally authorized to license the rights.
 
-**3.2. Licensed Technology**
+4.3. Commercial Exploitation
 
-Means the ARCH and ACCE mechanisms, architectures, workflows, software implementations, model structures, technical concepts, and other subject matter identified in Section 2, solely to the extent Licensor owns, controls, or is authorized to license the relevant rights.
+Any direct or indirect economic or commercial
+use of the Licensed Technology, including:
 
-**3.3. Commercial Exploitation**
+- commercial software development;
+- training and fine-tuning;
+- model deployment;
+- hosted inference;
+- API services;
+- commercial model distribution;
+- licensing and sublicensing;
+- sale of products;
+- subscriptions;
+- consulting;
+- integration;
+- commercial research and development;
+- customization;
+- maintenance;
+- commercial training;
+- paid access to applications;
+- derivative model commercialization;
+- commercial redistribution.
 
-Means direct or indirect use of Licensed Materials or Licensed Technology for economic or commercial advantage, including:
+4.4. Covered Receipts
 
-- Development of commercial software and AI systems.
-- Training and fine-tuning for commercial products.
-- Model deployment and hosting.
-- API and inference services.
-- Commercial model distribution.
-- Software and model licensing.
-- Sale of products incorporating Licensed Technology.
-- Subscription services.
-- Consulting and integration services.
-- Commercial research and development.
-- Commercial customization and maintenance.
-- Paid access to applications or platforms.
-- Commercial redistribution of authorized derivative products.
-
-**3.4. Covered Receipts**
-
-Means gross monetary or non-monetary consideration earned, invoiced, received, or irrevocably committed, whichever occurs first, by the Licensee or an authorized member of the Licensee Group from Commercial Exploitation of the Licensed Technology.
+Means all monetary and non-monetary
+consideration earned, invoiced, received
+or irrevocably committed, whichever occurs
+first, from commercial activities using,
+incorporating or materially relying on
+the Licensed Technology.
 
 Covered Receipts include:
 
-- Sales revenue.
-- Subscription revenue.
-- API and usage fees.
-- Licensing revenue.
-- Integration and development fees.
-- Deployment and hosting fees.
-- Consulting and maintenance fees.
-- Commercial training fees.
-- Advertising or sponsorship revenue attributable to the relevant product.
-- Revenue earned through authorized resellers and downstream distributors.
-- Non-cash commercial consideration valued at fair market value.
+(a) product sales;
+(b) subscriptions;
+(c) API and usage fees;
+(d) software licensing;
+(e) integration fees;
+(f) development fees;
+(g) deployment and hosting;
+(h) consulting and maintenance;
+(i) commercial training;
+(j) advertising attributable to the product;
+(k) sponsorship attributable to the product;
+(l) reseller and distributor receipts;
+(m) non-cash commercial consideration.
 
-**3.5. Permitted Deductions**
+4.5. Permitted Deductions
 
-Means exclusively:
+Only the following may be deducted:
 
-(a) VAT, sales taxes and equivalent transaction taxes actually collected and remitted to the competent authority;
+(a) VAT, sales taxes and equivalent indirect
+    taxes actually collected and remitted;
 
-(b) genuine refunds and chargebacks actually granted to customers;
+(b) genuine refunds and chargebacks actually
+    granted;
 
-(c) separately itemized third-party pass-through amounts collected as agent and remitted without markup.
+(c) separately itemized third-party pass-through
+    amounts collected as agent and remitted
+    without markup.
 
-Salaries, operating expenses, research costs, infrastructure, cloud costs, advertising expenses, commissions, financing costs, and income taxes are not Permitted Deductions.
+The following are not deductible:
 
+- salaries;
+- operating expenses;
+- research costs;
+- infrastructure;
+- cloud expenses;
+- commissions;
+- advertising;
+- financing costs;
+- depreciation;
+- income taxes;
+- general overhead.
 
-**3.6. Covered Revenue**
+4.6. Covered Revenue
 
-Means Covered Receipts minus Permitted Deductions.
+Covered Revenue means Covered Receipts minus
+Permitted Deductions.
 
-Covered Revenue is calculated before ordinary operating expenses and income taxes.
+Covered Revenue is calculated before ordinary
+operating expenses and income taxes.
 
-For the purpose of the USD 200,000 Global Aggregate Threshold, Covered Receipts shall include only gross monetary or non-monetary consideration directly attributable to the development, distribution, licensing, sale, provision, or commercial operation of products or services that use, incorporate, or are materially enabled by the Licensed Technology.
+It includes commercial revenue attributable
+to products and services using:
 
-Revenue from unrelated business activities, capital investments, financing, and non-commercial grants without a commercial deliverable shall not be included.
+- ARCH 1.0;
+- ACCE-C;
+- ACCE-D;
+- the ARCH 1.0 + ACCE integration;
+- the ACCE implementation kit;
+- derivatives of the Licensed Technology.
 
-Where Licensed Technology is integrated into a product or service that also contains substantial independent functionality, only the reasonably attributable portion of the gross revenue shall be counted, using the allocation principles established in Section 7.2.
+4.7. Licensee Group
 
-The calculation shall remain subject to the aggregation, accounting, reporting, and audit provisions of this Agreement.
+Means the Licensee and entities directly
+or indirectly controlling, controlled by,
+or under common control with the Licensee.
 
+Control means ownership of more than 50 percent
+of voting rights or equity, or actual power
+to direct management, financial or operational
+decisions.
 
-**3.7. Licensee Group**
+4.8. Rolling Threshold Period
 
-Means the Licensee and entities directly or indirectly controlling, controlled by, or under common control with the Licensee, including authorized subsidiaries, affiliates, successors, resellers, distributors, and downstream commercial sublicensees.
+Means every consecutive rolling period
+of twelve months during the License term.
 
-**3.8. Rolling Threshold Period**
+4.9. Global Aggregate Threshold
 
-Means every consecutive rolling period of twelve (12) months during the licence term.
+Means:
 
-**3.9. Global Aggregate Threshold**
+USD 1,000,000
 
-Means USD 200,000 of Covered Revenue during any Rolling Threshold Period, aggregated across all Licensed Technology, products, services, models, affiliates, and authorized commercial distribution channels covered by this Agreement.
+of aggregate Covered Revenue during any
+Rolling Threshold Period.
 
----
+============================================================
+ARTICLE 5 — REVENUE SCOPE AND ALLOCATION
+============================================================
 
-# 4. OWNERSHIP AND RESERVATION OF RIGHTS
+5.1. Fundamental principle
 
-## 4.1. Ownership
+Only commercial revenue attributable to
+the Licensed Technology is included.
 
-As between the Parties, Licensor retains all right, title and interest in the original Licensed Materials and any intellectual-property rights that Licensor owns or controls.
+Revenue from unrelated business activities
+is excluded.
 
-This Agreement grants limited permission to use the Licensed Technology. It does not transfer ownership.
+5.2. ARCH revenue
 
-## 4.2. Sole author attribution
+Revenue from products, services, software
+and commercial activities using ARCH is included.
 
-The Licensed Technology is attributed to:
+5.3. ACCE revenue
 
-**BENSALEM NASSIM**
+All revenue attributable to ACCE-C, ACCE-D,
+the ACCE implementation kit and ACCE-derived
+commercial products is included.
 
-The Licensee shall not claim to be the original author of the Licensor's original ARCH or ACCE materials.
+This applies even where ACCE is commercially
+exploited independently of the complete
+ARCH 1.0 model.
 
-## 4.3. Licensee contributions
+5.4. Combined products
 
-The Licensee retains ownership of independently created code, original documentation, independently developed tools, and other original contributions, subject to the underlying rights and obligations relating to Licensed Technology.
+Revenue from products or services combining
+ARCH and ACCE is included.
 
-A modification, fine-tuning, integration, or derivative model does not automatically transfer ownership of the underlying Licensed Materials.
+It is counted once as combined Covered Revenue.
 
-Commercial exploitation of a derivative incorporating or materially relying on Licensed Technology remains subject to this Agreement.
+5.5. Derivative products
 
-## 4.4. Non-exclusive rights
+Revenue from fine-tuned, adapted, quantized,
+distilled, compressed or merged derivatives
+incorporating or materially relying on
+Licensed Technology is included to the extent
+of the commercial value attributable to
+the Licensed Technology.
 
-The licence is non-exclusive.
+5.6. Mixed products and services
 
-Licensor remains free to develop, use, modify, publish, distribute, and license the Licensed Technology to other parties.
+Where a product or service includes both
+Licensed Technology and substantial independent
+functionality, Licensee shall use a reasonable,
+consistent and documented allocation.
 
-## 4.5. No implied transfer
+The allocation shall be based on:
 
-No ownership, assignment, patent ownership, trademark ownership, or exclusive right is transferred by implication.
+(a) standalone selling prices;
+(b) independently observable market prices;
+(c) fair market value;
+(d) a documented and objectively reasonable
+    allocation where the preceding methods
+    are unavailable.
 
-All rights not expressly granted remain reserved.
+If no reliable allocation exists, the full
+relevant contract value may be included.
 
----
+5.7. No artificial allocation
 
-# 5. LICENCE GRANT
+Licensee may not artificially allocate
+revenue to unrelated products, entities,
+services or contracts to reduce Covered Revenue.
 
-Subject to the Effective Date and continued compliance with this Agreement, Licensor grants Licensee a non-exclusive, worldwide, royalty-free, non-transferable licence during the Term to:
+5.8. Unrelated revenue
 
-1. Access, download, read and study the Licensed Materials.
-2. Reproduce and store copies for permitted development and deployment.
-3. Modify and adapt the source code.
-4. Implement and integrate ARCH and ACCE mechanisms.
-5. Develop derivative software and AI systems.
-6. Train and fine-tune authorized models.
-7. Modify model weights and create derivative checkpoints.
-8. Develop commercial applications and services.
-9. Host and deploy commercial implementations.
-10. Sell, distribute, and commercially exploit products incorporating Licensed Technology, subject to the Global Aggregate Threshold.
-11. Conduct internal commercial development and testing.
-12. Create documentation and implementation materials for derivative products.
+The following are excluded when genuinely
+unrelated to the Licensed Technology:
 
-The grant is strictly limited to rights that Licensor owns or is legally authorized to license.
+- independent software products;
+- unrelated consulting;
+- unrelated business units;
+- capital investments;
+- bona fide financing;
+- non-commercial grants without commercial
+  deliverables.
 
-## 5.1. Zero licence fee below the threshold
+5.9. No double counting
 
-The licence fee payable to Licensor for permitted Commercial Exploitation strictly below the Global Aggregate Threshold is:
+The same external economic transaction
+shall not be counted twice merely because
+it passes through several authorized group
+entities, agents, resellers or distributors.
 
-**USD 0 (ZERO UNITED STATES DOLLARS).**
+Internal group transactions shall be eliminated
+to the extent that they represent the same
+underlying external sale.
 
-No royalty or revenue share is payable to Licensor for such permitted exploitation.
+5.10. Economic substance
 
-This does not waive fees owed to third-party owners of software, datasets, models, libraries, APIs, or other components.
+The classification of revenue shall be based
+on actual use, technical integration and
+economic substance rather than invoice labels,
+product names or corporate arrangements.
 
-## 5.2. No standalone republication
+============================================================
+ARTICLE 6 — OWNERSHIP AND RESERVATION OF RIGHTS
+============================================================
 
-The Licensee may not sell, republish, or redistribute the complete Licensed Package as a standalone substitute for the original source distribution.
+6.1. Ownership
 
-The Licensee may distribute the components reasonably necessary for its derivative products, provided that the applicable notices, third-party licences, and contractual obligations are preserved.
+The Licensor retains all rights in the original
+Licensed Materials and intellectual property
+that he owns or controls.
 
-## 5.3. Derivative models
+6.2. Attribution
 
-Derivative models, adapters, checkpoints, fine-tuned weights, and implementations that incorporate or materially rely on Licensed Technology are covered by this Agreement.
+The original ARCH and ACCE materials are
+attributed to Bensalem Nassim to the extent
+of his original authorship.
 
-The Licensee may own its independent modifications but may not use derivative creation to circumvent the commercial threshold or the underlying licensing conditions.
+6.3. Licensee contributions
 
-## 5.4. No automatic rights in future versions
+The Licensee retains ownership of independently
+created code, documentation, tools and other
+original contributions.
 
-New ARCH generations, new ACCE implementations, separate research packages, and future releases are excluded unless expressly incorporated through a written amendment signed by both parties.
+6.4. Derivative materials
 
----
+Modification or fine-tuning does not transfer
+ownership of the underlying Licensed Materials.
 
-# 6. GLOBAL USD 200,000 COMMERCIAL THRESHOLD
+6.5. Non-exclusive rights
 
-## 6.1. Fundamental rule
+This License is non-exclusive.
 
-Commercial Exploitation under this Agreement is permitted without a licence fee only while aggregate Covered Revenue remains:
+6.6. No implied transfer
 
-**STRICTLY BELOW USD 200,000 IN EVERY ROLLING TWELVE-MONTH PERIOD.**
+No ownership, trademark, patent or exclusive
+right is transferred by implication.
 
-Exactly USD 200,000 is not below the threshold.
+============================================================
+ARTICLE 7 — LICENSE GRANT
+============================================================
 
-## 6.2. One shared threshold
+Subject to the Effective Date and compliance
+with this Agreement, the Licensor grants
+the Licensee a worldwide, non-exclusive,
+royalty-free, non-transferable license during
+the Term to:
 
-The USD 200,000 threshold is a single aggregate limit.
+1. Access and download Licensed Materials.
+2. Reproduce and store copies.
+3. Study and execute the software.
+4. Modify and adapt source code.
+5. Implement ARCH and ACCE mechanisms.
+6. Integrate ARCH and ACCE.
+7. Develop derivative software.
+8. Train and fine-tune authorized models.
+9. Modify model weights.
+10. Create derivative checkpoints.
+11. Develop commercial applications.
+12. Host and deploy implementations.
+13. Provide API and inference services.
+14. Sell and distribute authorized derivatives.
+15. Conduct internal commercial development.
+16. Create technical documentation.
 
-It applies to:
+All rights are limited to those the Licensor
+owns or is legally authorized to license.
 
-- ARCH 1.0.
-- ACCE-C.
-- ACCE-D.
-- The ARCH 1.0 + ACCE release.
-- The ACCE implementation kit.
-- Derivative models.
-- Commercial software.
-- APIs and hosted services.
-- Commercial applications.
-- Products and services incorporating Licensed Technology.
-- Authorized affiliates and downstream commercial channels.
+============================================================
+ARTICLE 8 — ZERO LICENSE FEE
+============================================================
 
-The threshold is not multiplied by the number of products, models, users, subsidiaries, territories, or distribution agreements.
+8.1. The license fee for permitted commercial
+exploitation strictly below the threshold is:
 
-## 6.3. Mandatory agreement before reaching the threshold
+USD 0.
 
-Before entering into a transaction, contract, renewal, expansion, or commercial commitment reasonably expected to cause Covered Revenue to reach or exceed USD 200,000 during a Rolling Threshold Period, Licensee must:
+8.2. No royalty or revenue share is payable
+to the Licensor below the threshold.
 
-(a) Notify Bensalem Nassim in writing.
+8.3. This does not waive third-party fees,
+software licenses, dataset licenses, API
+charges or other third-party obligations.
 
-(b) Initiate direct negotiations with Bensalem Nassim.
+8.4. The zero-fee authorization is conditional
+upon all applicable provisions of this Agreement.
 
-(c) Obtain a separate written agreement or amendment expressly authorizing exploitation at or above the threshold.
+============================================================
+ARTICLE 9 — DERIVATIVE MODELS
+============================================================
 
-(d) Ensure that the new agreement is signed by both parties before undertaking the exploitation that would reach or exceed the threshold.
+9.1. Derivatives incorporating or materially
+relying on Licensed Technology are covered.
 
-**Only Bensalem Nassim, as Licensor, may grant the additional permission under this licensing offer.**
+9.2. This includes, where legally applicable:
 
-Licensor is not obliged to accept a proposal or grant additional commercial rights.
+- adapters;
+- fine-tuned models;
+- quantized models;
+- distilled models;
+- merged models;
+- derivative checkpoints;
+- modified architectures;
+- integrated software.
 
-## 6.4. No automatic paid tier
+9.3. Licensee may own independently created
+modifications, subject to underlying rights.
 
-This Agreement establishes no automatic fee, royalty, revenue share, or post-threshold commercial package.
+9.4. Derivative creation shall not be used
+to circumvent the threshold.
 
-The conditions of any subsequent authorization must be individually negotiated and expressly agreed in writing.
+9.5. Standalone extraction of original ARCH
+components remains subject to Article 10.
 
-## 6.5. Unexpected threshold crossing
+============================================================
+ARTICLE 10 — STANDALONE ARCH EXPLOITATION
+============================================================
 
-If Covered Revenue unexpectedly reaches or exceeds USD 200,000 without an applicable signed authorization:
+10.1. Combined-package use
 
-(a) The commercial exploitation permission is automatically suspended immediately.
+Ordinary installation, operation, execution,
+integration, testing, maintenance, modification
+and commercial deployment of ARCH components
+strictly as part of the authorized ARCH 1.0
++ ACCE package are governed by this Agreement.
 
-(b) Licensee must stop new commercial sales, subscriptions, deployments, renewals, expansions, and sublicensing relying on Licensed Technology.
+10.2. Standalone ARCH
 
-(c) Licensee must notify Licensor within five (5) business days.
+Extraction, separation, reproduction,
+redistribution, deployment, licensing,
+commercialization or other independent
+exploitation of original ARCH 1.0 components
+outside the combined package is governed
+by ARCH-CCL-1.1, where the relevant rights
+are controlled by the Licensor.
 
-(d) Licensee must provide a written reconciliation of Covered Revenue.
+10.3. Examples
 
-(e) Commercial exploitation may resume only after a new written agreement signed by both parties becomes effective.
+Standalone exploitation includes:
 
-Non-commercial archival retention and activities strictly necessary to stop the unauthorized exploitation may continue.
+(a) independent use of the original ARCH
+    checkpoint without ACCE;
 
-## 6.6. Unauthorized exploitation
+(b) independent commercial hosting of ARCH;
 
-Commercial exploitation at or above the threshold without the required signed agreement is unauthorized.
+(c) distribution of standalone ARCH source code;
 
-Payment of damages, an invoice, or an amount subsequently requested by Licensor does not automatically create or restore licence rights.
+(d) distribution of original ARCH weights
+    independently of the combined package;
 
-Licensor retains all remedies available under applicable law.
+(e) incorporating extracted ARCH components
+    into a separate product that does not
+    constitute the authorized combined package.
 
-## 6.7. No circumvention
+10.4. Prior authorization
+
+Before standalone commercial exploitation,
+the Licensee must comply with ARCH-CCL-1.1.
+
+10.5. Threshold independence
+
+The USD 1,000,000 threshold in this Agreement
+does not authorize standalone ARCH exploitation.
+
+10.6. No circumvention
+
+Renaming, repackaging, reconfiguring,
+replacing or technically modifying ARCH
+does not transform standalone ARCH exploitation
+into authorized combined-package exploitation.
+
+10.7. Independent development
+
+Nothing prevents independent development
+of mechanisms, algorithms, models or software
+without unauthorized use of protected ARCH
+materials or confidential information.
+
+10.8. No double licensing
+
+The same activity shall not be charged or
+classified under both licenses merely because
+the combined package contains ARCH.
+
+Combined-package activities are governed
+by ARCH-ACCE-01.
+
+Standalone ARCH activities are governed
+by ARCH-CCL-1.1.
+
+The same external revenue shall not be
+counted twice for the same economic transaction.
+
+============================================================
+ARTICLE 11 — GLOBAL COMMERCIAL THRESHOLD
+============================================================
+
+11.1. Fundamental rule
+
+Free commercial exploitation is permitted
+only while aggregate Covered Revenue remains:
+
+STRICTLY BELOW USD 1,000,000
+IN EVERY ROLLING TWELVE-MONTH PERIOD.
+
+11.2. Shared threshold
+
+One aggregate threshold applies to:
+
+- ARCH 1.0;
+- ACCE-C;
+- ACCE-D;
+- ARCH 1.0 + ACCE;
+- ACCE_IMPLEMENTATION_KIT;
+- derivative models;
+- commercial software;
+- APIs;
+- hosted services;
+- applications;
+- products and services incorporating
+  Licensed Technology.
+
+11.3. Aggregation
+
+All Covered Revenue generated by the Licensee
+Group and authorized downstream commercial
+channels is aggregated.
+
+11.4. No multiplication
+
+The threshold is not multiplied by the number
+of products, entities, models, territories,
+customers or projects.
+
+11.5. Exactly USD 1,000,000
+
+Exactly USD 1,000,000 means the threshold
+has been reached.
+
+11.6. Prior authorization
+
+Before undertaking a transaction, renewal,
+expansion or commercial commitment reasonably
+expected to cause the threshold to be reached,
+Licensee must:
+
+(a) notify the Licensor in writing;
+(b) provide relevant revenue information;
+(c) negotiate additional authorization;
+(d) obtain a new written agreement signed
+    by both parties before the activity
+    that would reach or exceed the threshold.
+
+11.7. No automatic paid tier
+
+No automatic royalty, fee or revenue-sharing
+arrangement arises.
+
+11.8. Unexpected crossing
+
+If Covered Revenue unexpectedly reaches or
+exceeds the threshold without authorization:
+
+(a) commercial permission is immediately
+    suspended;
+
+(b) Licensee shall stop new commercial sales,
+    subscriptions, deployments, renewals,
+    expansions and sublicensing;
+
+(c) Licensee shall notify the Licensor
+    within five business days;
+
+(d) Licensee shall provide a revenue
+    reconciliation;
+
+(e) commercial exploitation may resume only
+    under a new signed agreement.
+
+11.9. Unauthorized exploitation
+
+Payment of damages or an invoice does not
+automatically create or restore license rights.
+
+11.10. No circumvention
 
 Licensee shall not circumvent the threshold by:
 
-- Splitting contracts.
-- Dividing products.
-- Using subsidiaries or affiliates.
-- Routing revenue through intermediaries.
-- Reclassifying commercial revenue.
-- Moving sales between jurisdictions.
-- Changing product names.
-- Creating separate entities.
-- Delaying invoices.
-- Using resellers or distributors to conceal revenue.
-- Dividing model deployments among different organizations under common control.
+- splitting contracts;
+- dividing products;
+- using subsidiaries;
+- routing revenue through intermediaries;
+- reclassifying receipts;
+- moving sales between jurisdictions;
+- creating artificial entities;
+- delaying invoices;
+- using resellers to conceal revenue;
+- separating deployments;
+- concealing ACCE revenue;
+- concealing ARCH revenue;
+- artificially allocating mixed products.
 
-Transactions shall be assessed according to their actual economic substance.
+============================================================
+ARTICLE 12 — REVENUE ACCOUNTING AND REPORTING
+============================================================
 
-## 6.8. Independent use
+12.1. Revenue recognition
 
-This Agreement does not restrict lawful independent development or public-domain use of material that is not protected by Licensor-controlled rights, subject to the contractual and confidentiality obligations that are independently enforceable.
+Covered Revenue is counted when earned, invoiced,
+received or irrevocably committed, whichever
+occurs first.
 
----
+12.2. No duplicate recognition
 
-# 7. REVENUE ACCOUNTING AND REPORTING
+Amounts previously counted shall not be counted
+again upon subsequent payment.
 
-## 7.1. Revenue recognition
+12.3. Bundled transactions
 
-Covered Revenue is counted when the relevant amount is first earned, invoiced, received, or irrevocably committed, whichever occurs first.
+Mixed transactions must use a documented
+reasonable allocation under Article 5.
 
-Amounts already counted upon an irrevocable commitment shall not be counted again when subsequently paid.
+12.4. Non-cash consideration
 
-## 7.2. Bundled transactions
+Barter, equity, tokens and other non-cash
+consideration shall be valued at fair market value.
 
-Where Licensed Technology is bundled with unrelated products or services, Licensee shall use a reasonable, consistently applied, documented allocation based on standalone selling prices or fair market value.
+12.5. Related-party transactions
 
-If no reliable allocation is documented, the full relevant contract value may be included.
+Related-party transactions shall be measured
+at the greater of actual consideration and
+arm's-length fair market value, except where
+the same underlying external transaction
+would otherwise be counted twice.
 
-## 7.3. Non-cash consideration
+12.6. Currency conversion
 
-Barter, equity, tokens, and other non-cash commercial consideration shall be valued at fair market value.
+Foreign currency shall be converted into USD
+using a recognized official or independent
+exchange-rate source consistently applied.
 
-Bona fide financing and non-commercial grants without a commercial deliverable are excluded.
+12.7. Records
 
-## 7.4. Related-party transactions
+Licensee shall retain accurate commercial
+records for seven years, or for a shorter
+period where mandatory law requires.
 
-Related-party transactions shall be counted at the greater of actual consideration and arm's-length fair market value.
+12.8. Quarterly reporting
 
-The same underlying third-party transaction shall not be counted twice merely because it passes through several authorized entities.
-
-## 7.5. Currency conversion
-
-Amounts in currencies other than USD shall be converted using a recognized official or independent exchange-rate source consistently applied and documented.
-
-## 7.6. Records
-
-Licensee shall maintain accurate commercial records sufficient to verify compliance with the Global Aggregate Threshold.
-
-Records shall be retained for seven (7) years, or for a shorter period if mandatory law requires.
-
-## 7.7. Quarterly reporting
-
-During periods of Commercial Exploitation, Licensee shall provide Licensor with a quarterly report within twenty (20) calendar days after the end of each calendar quarter.
+During periods of commercial exploitation,
+Licensee shall provide a quarterly report
+within twenty calendar days after each
+calendar quarter.
 
 The report shall identify:
 
-- Total Covered Revenue.
-- Permitted Deductions.
-- Net Covered Revenue.
-- Rolling twelve-month aggregate.
-- Relevant products and services.
-- Relevant authorized affiliates and commercial channels.
+- Covered Receipts;
+- Permitted Deductions;
+- Covered Revenue;
+- rolling twelve-month aggregate;
+- ARCH-related revenue;
+- ACCE-related revenue;
+- combined-package revenue;
+- mixed-product allocations;
+- relevant group entities;
+- relevant distributors and resellers.
 
-An annual officer-certified compliance statement shall also be provided.
+12.9. Annual certification
 
-## 7.8. Audit rights
+An authorized officer shall provide an
+annual compliance certification.
 
-On at least ten (10) business days' written notice, Licensor may appoint an independent professional bound by confidentiality to examine records reasonably necessary to verify compliance.
+12.10. Audit rights
 
-Ordinary audits shall occur no more than once per twelve-month period, unless a material discrepancy or breach is reasonably suspected.
+On at least ten business days' written notice,
+the Licensor may appoint an independent
+professional bound by confidentiality to
+examine records reasonably necessary to
+verify compliance.
 
-Licensor bears ordinary audit costs unless underreporting exceeds five percent (5%) or a deliberate omission is identified, in which case Licensee shall reimburse reasonable audit costs.
+Ordinary audits shall not occur more than
+once in twelve months unless a material
+discrepancy or breach is reasonably suspected.
 
----
+The Licensor bears ordinary audit costs.
 
-# 8. ATTRIBUTION AND AUTHORSHIP
+If underreporting exceeds five percent or
+intentional concealment is identified,
+Licensee shall reimburse reasonable audit costs.
 
-## 8.1. Attribution
+============================================================
+ARTICLE 13 — ATTRIBUTION AND AUTHORSHIP
+============================================================
 
-Where reasonably practicable, technical documentation and product materials identifying the Licensed Technology shall include:
+13.1. Where reasonably practicable, technical
+documentation and product materials identifying
+the Licensed Technology shall include:
 
-"Underlying ARCH architecture and ACCE mechanisms attributed to Bensalem Nassim. Used under licence."
+"Underlying ARCH architecture and ACCE
+mechanisms attributed to Bensalem Nassim.
+Used under license."
 
-## 8.2. Preservation of notices
+13.2. Preserve copyright and provenance notices.
 
-Licensee shall preserve copyright notices, authorship acknowledgements, version identifiers, and provenance information supplied with the Licensed Materials.
+13.3. Identify substantial modifications.
 
-## 8.3. Modifications
+13.4. Do not claim original authorship of
+the Licensor's original materials.
 
-Substantial modifications shall be identified as modifications made by Licensee.
+13.5. Do not suggest that the Licensor has
+tested, certified or endorsed a modified product.
 
-Licensee shall not suggest that Licensor has reviewed, tested, certified, or endorsed the modified product.
+13.6. No use of the Licensor's identity,
+portrait or signature as a commercial endorsement
+without separate written consent.
 
-## 8.4. Identity and endorsement
+============================================================
+ARTICLE 14 — AFFILIATES, CONTRACTORS AND
+SUBLICENSING
+============================================================
 
-Licensee may not use the Licensor's name, portrait, signature, or personal identity as a commercial brand, certification, endorsement, or promotional claim without separate prior written consent.
+14.1. Employees and contractors may access
+the Licensed Materials as necessary for
+authorized activities.
 
----
+14.2. Such persons must be subject to
+appropriate confidentiality and use restrictions.
 
-# 9. AFFILIATES, CONTRACTORS AND SUBLICENSING
+14.3. No third party may independently exploit
+Licensed Technology without a written downstream
+agreement or joinder containing obligations
+no less protective than this Agreement.
 
-## 9.1. Internal personnel
+14.4. Licensee remains responsible for the
+acts and omissions of authorized parties.
 
-Licensee may allow employees and contractors to access the Licensed Materials where necessary to exercise the permitted rights.
+14.5. All relevant downstream Covered Revenue
+must be included.
 
-Such individuals must be bound by appropriate confidentiality and use restrictions.
+14.6. Assignment, transfer or sublicensing
+of this Agreement requires the Licensor's
+prior written consent.
 
-## 9.2. Downstream authorization
+14.7. A merger, change of control or transfer
+of substantially all relevant business assets
+requires prior written consent.
 
-No third party may independently exploit Licensed Technology unless it has entered into a written downstream agreement or joinder containing obligations no less protective than this Agreement.
-
-## 9.3. Responsibility
-
-Licensee remains responsible for the acts and omissions of parties it authorizes.
-
-All authorized downstream commercial revenue must be included in Covered Revenue.
-
-## 9.4. Transfer
-
-Licensee may not assign, transfer, sublicense, or otherwise dispose of this Agreement without Licensor's prior written consent.
-
-A merger, change of control, or transfer of substantially all relevant business assets requires prior written consent.
-
----
-
-# 10. RESTRICTIONS
+============================================================
+ARTICLE 15 — RESTRICTIONS
+============================================================
 
 Licensee shall not:
 
-1. Claim authorship of the original Licensed Materials.
-2. Remove or falsify authorship and provenance notices.
-3. Sell the complete Licensed Package as a standalone substitute for the original release.
-4. Misrepresent Licensor's endorsement or approval.
-5. Claim unverified technical performance or scientific results as established facts.
-6. Claim that all theoretical ARCH mechanisms are implemented in the delivered model.
-7. Misappropriate third-party intellectual property.
-8. Use the Licensed Materials outside the scope of this Agreement.
-9. Exploit Licensed Technology commercially after suspension or termination.
-10. Circumvent the Global Aggregate Threshold.
+1. Claim authorship of original materials.
+2. Remove provenance notices.
+3. Sell the complete Licensed Package as
+   a standalone substitute for the original.
+4. Misrepresent endorsement or approval.
+5. Claim unverified technical performance.
+6. Claim theoretical mechanisms are implemented
+   when they are not.
+7. Misappropriate third-party rights.
+8. Exploit outside the scope of this Agreement.
+9. Exploit commercially after suspension.
+10. Circumvent the commercial threshold.
 11. Conceal or falsify Covered Revenue.
-12. Represent a derivative model as the unmodified original ARCH model.
-13. Register intellectual-property rights over Licensor's original protected expression as if created independently by Licensee.
+12. Misrepresent derivative models as original.
+13. Register Licensor-owned protected expression
+    as independently created intellectual property.
+14. Reclassify ACCE revenue as unrelated revenue
+    when it is attributable to the Licensed Package.
+15. Reclassify standalone ARCH as combined use
+    merely to avoid ARCH-CCL-1.1.
 
-Nothing in this Section prohibits independently developed technology or lawful use of unprotected ideas, methods, mathematical concepts, or public-domain material where applicable law permits such use.
+Nothing prohibits lawful independent development
+or use of unprotected ideas and methods.
 
----
+============================================================
+ARTICLE 16 — CONFIDENTIALITY AND SECURITY
+============================================================
 
-# 11. CONFIDENTIALITY AND SECURITY
+16.1. Confidential Information means non-public
+technical, commercial or business information
+supplied by the Licensor and identified as
+confidential or reasonably understood as such.
 
-## 11.1. Confidential Information
+16.2. Public information is not automatically
+Confidential Information.
 
-Confidential Information means non-public technical, commercial, or business information supplied by Licensor and identified as confidential or reasonably understood to be confidential.
+16.3. Licensee shall apply reasonable technical
+and organizational safeguards.
 
-Publicly available source documents and information are not automatically confidential.
+16.4. Confidentiality obligations do not apply
+to information that Licensee can demonstrate:
 
-## 11.2. Protection
+(a) was lawfully public;
+(b) became public without breach;
+(c) was already lawfully known;
+(d) was independently developed;
+(e) was lawfully received from an unrestricted
+    third-party source.
 
-Licensee shall apply reasonable technical and organizational safeguards and restrict access to persons who need the information for permitted purposes.
+16.5. Confidentiality continues for five years
+after termination and, for qualifying trade
+secrets, for as long as protected by law.
 
-## 11.3. Exceptions
+============================================================
+ARTICLE 17 — INTELLECTUAL PROPERTY AND
+THIRD-PARTY RIGHTS
+============================================================
 
-Confidentiality obligations do not apply to information that Licensee can demonstrate:
+17.1. This Agreement grants only rights the
+Licensor owns or controls or is authorized
+to license.
 
-(a) Was lawfully public before disclosure.
+17.2. It creates no monopoly over unprotected
+ideas, mathematical principles, scientific
+facts or methods.
 
-(b) Became public without breach.
+17.3. No patent license is granted unless a
+separate signed schedule expressly identifies
+the patent, owner, territory, claims and acts.
 
-(c) Was already lawfully known.
+17.4. Third-party components remain subject
+to their own licenses.
 
-(d) Was independently developed without use of Confidential Information.
+These may include:
 
-(e) Was lawfully obtained from an unrestricted third-party source.
+- PyTorch;
+- Python;
+- third-party datasets;
+- external AI models;
+- external libraries;
+- APIs;
+- hardware technologies;
+- open-source dependencies;
+- documentation;
+- trademarks.
 
-## 11.4. Duration
+17.5. The inclusion of a third-party component
+does not establish Licensor ownership.
 
-Confidentiality obligations continue for five (5) years after termination and, for qualifying trade secrets, for as long as they remain protected under applicable law.
+17.6. Licensee is responsible for obtaining
+necessary third-party permissions.
 
----
+17.7. No dataset ownership or third-party
+training-data rights are granted.
 
-# 12. INTELLECTUAL PROPERTY AND THIRD-PARTY RIGHTS
+============================================================
+ARTICLE 18 — IMPLEMENTATION STATUS
+============================================================
 
-## 12.1. Scope of rights
+18.1. ARCH 1.0 + ACCE is a research implementation.
 
-This Agreement grants only intellectual-property rights that Licensor owns or controls or is legally authorized to license.
+18.2. It is not represented as a production-ready
+conversational assistant.
 
-It does not create an intellectual-property monopoly over ideas, algorithms, mathematical principles, techniques, procedures, systems, or methods that applicable law does not protect.
+18.3. The release contains integrated
+ACCE-C-EMB, ACCE-C-ST and ACCE-D variants.
 
-## 12.2. Contractual obligations
+18.4. The original SuperAttention checkpoint
+and implementation are preserved as reference
+models.
 
-The Parties agree to comply with the express contractual obligations of this Agreement to the maximum extent permitted by applicable law.
+18.5. ACCE_IMPLEMENTATION_KIT contains
+reference ACCE-C and ACCE-D modules.
 
-The contractual restrictions do not bind non-signatories and do not create exclusive rights against the public over unprotected subject matter.
+18.6. The kit is not a separate complete
+ARCH model.
 
-## 12.3. Patent exclusion
+18.7. Theoretical mechanisms not implemented
+in the release are not represented as
+implemented features.
 
-No patent licence is granted unless a separate signed schedule expressly identifies:
+18.8. This License does not represent the
+delivered model as ARCH 3.0.
 
-- Patent or application number.
-- Owner.
-- Territory.
-- Relevant claims.
-- Licensed acts.
+18.9. Benchmark results are experimental
+observations, not performance guarantees.
 
-## 12.4. Third-party components
+18.10. Licensee is responsible for validating
+derivative implementations before deployment.
 
-This Agreement does not grant rights in third-party components merely because they are included, referenced, or required by the Licensed Materials.
+============================================================
+ARTICLE 19 — NO TECHNICAL WARRANTY
+============================================================
 
-Examples include:
-
-- PyTorch.
-- Python.
-- Third-party datasets.
-- Third-party software libraries.
-- External AI models.
-- Hardware and GPU technologies.
-- External APIs.
-- Open-source dependencies.
-- Third-party documentation and trademarks.
-
-Those components remain subject to their own applicable licences and terms.
-
-Licensee is responsible for obtaining the third-party permissions required for its implementation.
-
-## 12.5. Datasets and training materials
-
-The presence of a dataset or third-party source in a distribution does not establish that Licensor owns its copyright or has authority to relicense it.
-
-The grant applies only to rights that Licensor can lawfully grant.
-
-## 12.6. Independent development
-
-Nothing in this Agreement prevents independent development of technology without using protected expression, confidential information, or other enforceable rights belonging to Licensor.
-
----
-
-# 13. IMPLEMENTATION STATUS AND TECHNICAL REPRESENTATIONS
-
-## 13.1. Research status
-
-ARCH 1.0 + ACCE is a research implementation.
-
-The delivered model is not represented as a production-ready conversational assistant.
-
-## 13.2. Actual implementation
-
-The release contains integrated ACCE-C-EMB, ACCE-C-ST, and ACCE-D variants.
-
-The original SuperAttention checkpoint and implementation are preserved as reference models.
-
-## 13.3. ACCE reference kit
-
-ACCE_IMPLEMENTATION_KIT contains independently tested ACCE-C and ACCE-D reference modules.
-
-The kit is not a separate complete ARCH model.
-
-## 13.4. Implementation limitations
-
-Theoretical mechanisms not implemented in the release are not represented as implemented features.
-
-The absence of ARCH 3.0 sources and checkpoints in the supplied workspace means this licence does not represent the delivered model as ARCH 3.0.
-
-## 13.5. Performance claims
-
-Benchmark results and training reports are experimental observations.
-
-They do not constitute a guarantee of quality, speed, security, scalability, accuracy, commercial performance, or superiority over other architectures.
-
-## 13.6. Independent validation
-
-Licensee is responsible for testing and validating any derivative implementation before commercial deployment.
-
----
-
-# 14. NO TECHNICAL WARRANTY
-
-The Licensed Materials and Licensed Technology are provided:
+The Licensed Materials are provided:
 
 "AS IS" AND "AS AVAILABLE".
 
-To the maximum extent permitted by law, Licensor makes no warranty concerning:
+To the maximum extent permitted by law,
+the Licensor makes no warranty concerning:
 
-- Accuracy or completeness.
-- Merchantability.
-- Fitness for a particular purpose.
-- Non-infringement.
-- Patentability.
-- Security.
-- Safety.
-- Compatibility.
-- Performance.
-- Scalability.
-- Availability.
-- Commercial success.
-- Error-free operation.
+- accuracy;
+- completeness;
+- merchantability;
+- fitness for a particular purpose;
+- non-infringement;
+- patentability;
+- security;
+- safety;
+- compatibility;
+- performance;
+- scalability;
+- availability;
+- commercial success;
+- error-free operation.
 
-No AGI, quantum advantage, general intelligence, or other unverified technical capability is guaranteed.
+No AGI, quantum advantage or other unverified
+technical capability is guaranteed.
 
-Licensee remains responsible for its own products, implementations, users, customers, regulatory obligations, data protection, cybersecurity, and third-party permissions.
+Licensee remains responsible for its own
+products, customers, users, regulatory
+obligations, cybersecurity and third-party rights.
 
----
+============================================================
+ARTICLE 20 — INDEMNITY AND LIMITATION OF LIABILITY
+============================================================
 
-# 15. INDEMNITY AND LIMITATION OF LIABILITY
+20.1. Licensee is responsible for its own
+products, modifications, deployment and
+commercial activities.
 
-## 15.1. Licensee responsibility
+20.2. To the extent permitted by law, Licensee
+shall indemnify the Licensor against third-party
+claims arising from Licensee's products,
+unlawful activities, unauthorized distribution
+or breach of this Agreement.
 
-Licensee shall be responsible for its own products, modifications, deployment, distribution, and commercial activities.
+20.3. To the maximum extent permitted by law,
+the Licensor shall not be liable for indirect,
+incidental, special, punitive or consequential
+damages, loss of profits, loss of revenue,
+loss of data or business interruption.
 
-To the extent permitted by applicable law, Licensee shall indemnify Licensor against third-party claims arising from Licensee's products, unlawful activities, unauthorized distribution, or breach of this Agreement.
+20.4. Nothing excludes liability that cannot
+lawfully be excluded, including fraud or
+wilful misconduct where applicable.
 
-## 15.2. Exclusion of indirect damages
+20.5. The Licensor does not warrant that all
+Licensed Technology is free of third-party
+rights.
 
-To the maximum extent permitted by applicable law, Licensor shall not be liable for indirect, incidental, special, punitive, or consequential damages, loss of profits, loss of revenue, loss of data, or business interruption.
+============================================================
+ARTICLE 21 — TERM, SUSPENSION AND TERMINATION
+============================================================
 
-## 15.3. Mandatory exceptions
+21.1. Term
 
-Nothing excludes liability that cannot lawfully be excluded, including liability for fraud or wilful misconduct where mandatory law prohibits exclusion.
+This Agreement begins on the Effective Date
+and continues until terminated.
 
-## 15.4. Third-party claims
+21.2. Termination by Licensee
 
-Licensor does not warrant that the Licensed Technology is free from third-party rights or that every component is exclusively owned by Licensor.
+Licensee may terminate by written notice.
 
----
+21.3. Termination by Licensor
 
-# 16. TERM, SUSPENSION AND TERMINATION
+The Licensor may terminate for convenience
+on sixty calendar days' written notice.
 
-## 16.1. Term
+21.4. Material breach
 
-This Agreement begins on the Effective Date and continues until terminated in accordance with this Section.
+Either party may terminate for material breach
+if the breach is not cured within fifteen
+calendar days after written notice, where
+the breach is capable of remedy.
 
-## 16.2. Termination by Licensee
+21.5. Immediate suspension
 
-Licensee may terminate this Agreement by written notice.
+The Licensor may immediately suspend commercial
+rights where:
 
-## 16.3. Termination by Licensor
+(a) the Global Aggregate Threshold is reached
+    without authorization;
 
-Licensor may terminate for convenience on sixty (60) calendar days' written notice.
+(b) Licensee materially conceals or misreports
+    revenue;
 
-## 16.4. Material breach
+(c) unauthorized sublicensing occurs;
 
-Either Party may terminate for material breach if the breach is not cured within fifteen (15) calendar days after written notice, where the breach is capable of cure.
+(d) Licensed Materials are materially misused;
 
-## 16.5. Immediate suspension
+(e) a material confidentiality or security
+    breach occurs;
 
-Licensor may immediately suspend commercial rights where:
+(f) continued use creates a material legal risk.
 
-(a) The Global Aggregate Threshold has been reached without authorization.
+21.6. Consequences
 
-(b) Licensee has materially concealed or misreported revenue.
+Upon suspension or termination, Licensee shall
+cease the affected Commercial Exploitation.
 
-(c) Unauthorized sublicensing has occurred.
+Upon termination, Licensee shall securely
+delete or return Licensed Materials under
+its control, except for one archival copy
+retained exclusively for legal compliance.
 
-(d) Licensed Materials have been materially misused.
+21.7. Survival
 
-(e) A material confidentiality or security breach has occurred.
+Ownership, attribution, accrued accounting
+obligations, confidentiality, audit rights
+relating to prior periods, liability and
+dispute-resolution provisions survive as
+appropriate.
 
-(f) Continued use creates a material legal risk.
+============================================================
+ARTICLE 22 — NOTICES AND GENERAL PROVISIONS
+============================================================
 
-## 16.6. Consequences
-
-Upon suspension or termination, Licensee shall cease the affected Commercial Exploitation.
-
-Upon termination, Licensee shall securely delete or return Licensed Materials under its control, except for one archival copy retained exclusively for legal compliance.
-
-## 16.7. Survival
-
-Ownership, attribution, accrued accounting obligations, confidentiality, audit rights relating to prior periods, liability, and dispute-resolution provisions survive as appropriate.
-
----
-
-# 17. GENERAL PROVISIONS
-
-## 17.1. Notices
+22.1. Notices
 
 Formal notices shall be sent to:
 
 Bensalem Nassim
 nassimbensalem42@gmail.com
 
-A notice shall be deemed received upon an affirmative acknowledgement or reliable delivery confirmation without a rejection or bounce.
+22.2. Receipt
 
-## 17.2. Entire agreement
+A notice is deemed received upon affirmative
+acknowledgement or reliable delivery confirmation
+without rejection or bounce.
 
-This Agreement, its schedules, and the individualized agreement constitute the entire agreement concerning the Licensed Package.
+22.3. Entire agreement
 
-## 17.3. Amendments
+This Agreement, its schedules and the
+individualized agreement constitute the
+entire agreement concerning the Licensed Package.
 
-Any amendment, additional permission, threshold authorization, assignment, or addition of Licensed Materials must be in writing and signed by both parties.
+22.4. Amendments
 
-## 17.4. Severability
+Any amendment, additional permission,
+threshold authorization, assignment or
+addition of Licensed Materials must be in
+writing and signed by both parties.
 
-If any provision is invalid or unenforceable, it shall be modified to the minimum extent necessary where legally permitted.
+22.5. Severability
 
-The remaining provisions shall continue in effect.
+Invalid provisions shall be modified to the
+minimum extent necessary where legally permitted.
 
-## 17.5. No waiver
+The remaining provisions remain effective.
 
-Failure to enforce a provision does not constitute a waiver.
+22.6. No waiver
 
-## 17.6. Independent parties
+Failure to enforce a provision does not
+constitute a waiver.
 
-This Agreement does not create a partnership, agency, employment relationship, or joint venture.
+22.7. Independent parties
 
-## 17.7. Electronic signatures
+No partnership, agency, employment relationship
+or joint venture is created.
 
-Legally valid electronic signatures and counterparts may be used where recognized by applicable law.
+22.8. Electronic signatures
 
-## 17.8. Language
+Legally valid electronic signatures and
+counterparts may be used where recognized
+by applicable law.
+
+22.9. Language
 
 This Agreement is drafted in English.
 
-The English version controls unless the parties sign an expressly controlling bilingual version, subject to mandatory law.
+The English version controls unless the
+parties sign an expressly controlling
+bilingual version, subject to mandatory law.
 
-## 17.9. Governing law
+============================================================
+ARTICLE 23 — GOVERNING LAW AND DISPUTE RESOLUTION
+============================================================
 
-To the extent legally permitted, this Agreement and the contractual obligations arising from it shall be governed by the substantive laws of the State of New York, United States of America, without giving effect to its conflict-of-laws rules.
+23.1. Governing law
 
-This choice does not displace mandatory laws that apply irrespective of contractual choice.
+This Agreement and its contractual obligations
+are governed by the substantive laws of
+Switzerland, subject to mandatory laws.
 
-The existence, ownership, validity, scope, infringement, and territorial remedies of intellectual-property rights remain subject to the applicable mandatory law.
+23.2. Intellectual property
 
-## 17.10. Good-faith negotiation and ICC arbitration
+The existence, ownership, validity, scope,
+infringement and territorial remedies of
+intellectual property rights remain subject
+to applicable territorial law.
 
-The Parties shall first attempt to resolve disputes through good-faith direct negotiations for thirty (30) calendar days after written notification of the dispute.
+23.3. Negotiation
 
-If no settlement is reached, the dispute shall be finally settled by arbitration administered by the International Court of Arbitration of the International Chamber of Commerce (ICC) under its Rules of Arbitration in force when the Request for Arbitration is submitted.
+The parties shall attempt good-faith direct
+negotiations for thirty calendar days after
+written notification of a dispute.
 
-The following shall apply:
+23.4. Arbitration
 
-(a) Legal seat of arbitration: Geneva, Switzerland.
+If no settlement is reached, the dispute
+shall be finally settled by arbitration
+administered by the International Court
+of Arbitration of the ICC under its Rules
+in force when the arbitration is commenced.
 
-(b) Number of arbitrators: one (1).
+23.5. Seat
 
-(c) Arbitration language: English.
+Geneva, Switzerland.
 
-(d) Law governing the arbitration agreement: Swiss law, subject to mandatory law of the seat.
+23.6. Arbitrators
 
-(e) Interim measures: either Party may request emergency or interim relief from a competent court or emergency arbitrator where available.
+One arbitrator.
 
-(f) Finality: the award shall be final and binding, subject to the limited remedies available under applicable law.
+23.7. Language
 
-(g) Enforcement: recognition and enforcement may be sought under the 1958 New York Convention where applicable.
+English.
 
-(h) Confidentiality: arbitration proceedings shall remain confidential except where disclosure is legally required or necessary to protect or enforce a legal right.
+23.8. Arbitration agreement law
 
-## 17.11. Mandatory rights
+Swiss law, subject to mandatory law of the seat.
 
-Nothing in this Agreement excludes mandatory rights or remedies that cannot lawfully be waived.
+23.9. Interim measures
 
----
+Either party may request emergency or interim
+relief from a competent court or emergency
+arbitrator where available.
 
-# 18. PUBLICATION STATUS AND EXECUTION
+23.10. Finality
 
-## 18.1. Unsigned public edition
+The award is final and binding, subject to
+the limited remedies available under law.
+
+23.11. Enforcement
+
+Recognition and enforcement may be sought
+under the 1958 New York Convention where
+applicable.
+
+23.12. Confidentiality
+
+Proceedings shall remain confidential except
+where disclosure is legally required or
+necessary to protect or enforce a legal right.
+
+23.13. Mandatory rights
+
+Nothing excludes mandatory rights or remedies
+that cannot lawfully be waived.
+
+============================================================
+ARTICLE 24 — PUBLICATION AND EXECUTION
+============================================================
+
+24.1. Unsigned public edition
 
 This publication is intentionally unsigned.
 
-It is not a completed licence agreement.
+It is not an executed license agreement.
 
-No Licensee identity or signature is missing from this public version.
+24.2. Required individualized agreement
 
-## 18.2. Required individualized agreement
+Before any license rights begin, the
+individualized agreement must contain:
 
-Before any licence rights begin, the individualized agreement must contain:
+- Licensor: BENSALEM NASSIM;
+- Licensee's complete legal identity;
+- License ID: ARCH-ACCE-01;
+- License Version: Public Edition 1.1;
+- exact Licensed Package;
+- Effective Date;
+- express incorporation of this document;
+- agreed amendments;
+- Licensor's signature;
+- Licensee's signature;
+- actual signature dates.
 
-- Licensor: BENSALEM NASSIM.
-- Licensee's complete legal identity.
-- License ID: ARCH-ACCE-01.
-- Licence version: Public Edition 1.0.
-- Exact Licensed Package.
-- Effective Date.
-- Express incorporation of this document.
-- Any individually negotiated amendments.
-- Signature of Bensalem Nassim.
-- Signature of Licensee or authorized representative.
-- Actual signature dates.
+24.3. Execution
 
-## 18.3. Execution
+The agreement may be executed by legally
+valid electronic signatures or wet-ink signatures.
 
-The individualized agreement may be executed by legally valid electronic signatures or wet-ink signatures.
+Each party shall retain the executed document
+and associated signature evidence.
 
-Each party shall retain the fully executed document and its associated signature evidence.
+24.4. Incorporation by hash
 
-## 18.4. Incorporation by hash
+The individualized agreement shall identify
+this public License by its License ID,
+version, publication date and SHA-256 digest.
 
-The individualized agreement shall incorporate this public licence version by its License ID, version, publication date, and SHA-256 digest.
+The digest shall be recorded in the signed
+agreement or an accompanying signed manifest.
 
-The digest shall be recorded in the signed agreement or an accompanying signed manifest.
+============================================================
+SCHEDULE A — LICENSED PACKAGE
+============================================================
 
----
-
-# SCHEDULE A — LICENSED PACKAGE
-
-## A.1. ARCH 1.0 + ACCE release
+A.1. ARCH 1.0 + ACCE release
 
 ARCH_1_0_ACCE_RELEASE.zip
 
 Includes:
 
-- ARCH 1.0 model and original checkpoint.
-- SuperAttention reference.
-- Fine-tuned SuperAttention.
-- ACCE-C-EMB.
-- ACCE-C-ST.
-- ACCE-D.
-- Model source code.
-- Model weights and checkpoints.
-- Tokenizer and configurations.
-- DToken and dTokSpace implementation.
-- HLCTC-S and DperD implementation.
-- Attention-Revers.
-- CCM and CRC.
-- MPS-ADN.
-- NUCLEUS-6 local components.
-- Training and evaluation scripts.
-- Tests, reports and documentation.
-- Included ARCH 1.0 and ARCH 2.0 technical source documents.
+- ARCH 1.0 model and original checkpoint;
+- SuperAttention reference;
+- fine-tuned SuperAttention;
+- ACCE-C-EMB;
+- ACCE-C-ST;
+- ACCE-D;
+- source code;
+- weights and checkpoints;
+- tokenizer and configurations;
+- DToken and dTokSpace implementation;
+- HLCTC-S and DperD;
+- Attention-Revers;
+- CCM and CRC;
+- MPS-ADN;
+- NUCLEUS-6 local components;
+- training and evaluation scripts;
+- tests and reports;
+- documentation;
+- included ARCH 1.0 and ARCH 2.0
+  technical source documents.
 
-## A.2. ACCE implementation kit
+A.2. ACCE implementation kit
 
 ACCE_IMPLEMENTATION_KIT.zip
 
 Includes:
 
-- ACCE-C reference module.
-- ACCE-D reference module.
-- Causal correction mechanisms.
-- Distributed head allocation.
-- Teacher residual targets.
-- Distillation losses.
-- Gate calibration.
-- Unit tests.
-- Synthetic benchmark scripts.
-- Benchmark results.
-- Integration documentation.
-- Technical implementation examples.
+- ACCE-C reference module;
+- ACCE-D reference module;
+- causal correction mechanisms;
+- distributed head allocation;
+- teacher residual targets;
+- distillation losses;
+- gate calibration;
+- unit tests;
+- synthetic benchmark scripts;
+- benchmark results;
+- integration documentation;
+- technical examples.
 
-## A.3. Derivative materials
+A.3. Derivatives
 
-The licence also covers derivatives and adaptations that incorporate or materially rely on the Licensed Materials, to the extent of Licensor-controlled rights and subject to third-party rights.
+Derivatives and adaptations incorporating
+or materially relying on Licensed Materials
+are covered to the extent of Licensor-controlled
+rights and subject to third-party rights.
 
-## A.4. Excluded future packages
+A.4. Excluded future packages
 
-The following are not automatically included:
+Not automatically included:
 
-- Future ARCH 2.x or 3.x model releases not contained in the exact archives.
-- Separate Hyper-LoRA packages.
-- ARCH ULTIME packages not included in the archives.
-- Future patents and patent applications.
-- Future standalone research packages.
-- Separate third-party software and datasets.
+- future ARCH 2.x or 3.x model releases;
+- separate Hyper-LoRA packages;
+- ARCH ULTIME packages not included;
+- future patents and applications;
+- future standalone research packages;
+- separate third-party software and datasets.
 
-Their inclusion requires a written amendment signed by both parties.
+Their inclusion requires a written amendment
+signed by both parties.
 
----
+============================================================
+SCHEDULE B — THIRD-PARTY AND EXPRESS EXCLUSIONS
+============================================================
 
-# SCHEDULE B — THIRD-PARTY AND EXPRESS EXCLUSIONS
-
-This licence does not grant:
+This License does not grant:
 
 1. Third-party software rights.
 2. Third-party model rights.
 3. Third-party dataset rights.
 4. Third-party patent rights.
 5. Third-party trademarks.
-6. Rights in external APIs and services.
-7. Rights in third-party documentation.
-8. Rights in public-domain material owned by nobody.
-9. Rights in materials Licensor does not own or control.
-10. Any patent licence.
-11. Any guaranteed support or maintenance service.
-12. Any guarantee of scientific validation or commercial performance.
+6. External API rights.
+7. Third-party documentation rights.
+8. Public-domain ownership rights.
+9. Rights in materials the Licensor does not
+   own or control.
+10. Any patent license absent a signed schedule.
+11. Guaranteed support or maintenance.
+12. Guaranteed scientific validation.
+13. Guaranteed commercial performance.
 
-Third-party terms remain applicable independently.
+Third-party terms remain independently applicable.
 
----
+============================================================
+SCHEDULE C — COMMERCIAL THRESHOLD
+============================================================
 
-# SCHEDULE C — COMMERCIAL THRESHOLD
+SINGLE SHARED AGGREGATE THRESHOLD:
 
-**Single shared aggregate threshold: USD 200,000.**
+USD 1,000,000.
 
-- Licence fee below threshold: USD 0.
-- Measurement: gross Covered Receipts less Permitted Deductions.
+- License fee below threshold: USD 0.
+- Measurement: Covered Receipts less
+  Permitted Deductions.
 - Period: every rolling twelve-month period.
-- Permission: only while Covered Revenue is strictly below USD 200,000.
-- Exactly USD 200,000: threshold reached.
-- Before reaching the threshold: prior negotiation and signed authorization required.
-- Above threshold: no automatic licence or paid tier.
-- Authorized affiliates and downstream channels: aggregated.
-- Derivative models and commercial implementations: included.
+- Permission: only while Covered Revenue is
+  strictly below USD 1,000,000.
+- Exactly USD 1,000,000: threshold reached.
+- Before reaching the threshold: prior
+  negotiation and signed authorization required.
+- Above threshold: no automatic paid tier.
+- ARCH revenue: included.
+- ACCE-C revenue: included.
+- ACCE-D revenue: included.
+- ACCE implementation kit revenue: included.
+- Combined products: included.
+- Derivatives: included.
+- Affiliates and downstream channels:
+  aggregated where attributable.
+- Unrelated business activities: excluded.
+- Duplicate recognition: prohibited.
+- Artificial allocation: prohibited.
 - Circumvention: prohibited.
 
-Only a separate written agreement signed by Bensalem Nassim and Licensee can authorize commercial exploitation at or above the threshold.
+Only a separate written agreement signed
+by Bensalem Nassim and the Licensee may
+authorize commercial exploitation at or
+above the threshold.
 
----
+============================================================
+SCHEDULE D — EXACT PACKAGE IDENTIFICATION
+============================================================
 
-# SCHEDULE D — EXACT PACKAGE IDENTIFICATION
+The following SHA-256 digests identify the
+exact ZIP archives incorporated into this
+Public Edition.
 
-The following SHA-256 digests identify the exact ZIP archives incorporated into this public edition.
+File:
+ACCE_IMPLEMENTATION_KIT.zip
 
-| File | SHA-256 |
-|---|---|
-| ACCE_IMPLEMENTATION_KIT.zip | 96d8edf19bd2239829624ed2fc565754ab6c103a41b5c3af546d983a5cd45f2f |
-| ARCH_1_0_ACCE_RELEASE.zip | 8b24d8328ef1eda5bd26e2f7af2236c970ac545bb808c23a5c2689bdf47d2353 |
+SHA-256:
+96d8edf19bd2239829624ed2fc565754ab6c103a41b5c3af546d983a5cd45f2f
 
-A different SHA-256 digest identifies a different archive edition and is not automatically included.
+File:
+ARCH_1_0_ACCE_RELEASE.zip
 
-The package hashes are calculated over the exact ZIP file bytes.
+SHA-256:
+8b24d8328ef1eda5bd26e2f7af2236c970ac545bb808c23a5c2689bdf47d2353
 
-The internal file manifests distributed with the archives provide additional file-level integrity verification.
+A different SHA-256 digest identifies a
+different archive edition and is not
+automatically included.
 
----
+The hashes are calculated over the exact
+ZIP archive bytes.
 
-**END OF PUBLIC STANDARD LICENSING TERMS**
+Internal file manifests provide additional
+file-level integrity verification.
 
-License ID: ARCH-ACCE-01
+============================================================
+FINAL PROVISION
+============================================================
 
-Sole Licensor and Author:
+ARCH-ACCE-01
+PUBLIC EDITION 1.1
 
-BENSALEM NASSIM
+Copyright (c) 2025-2026 Bensalem Nassim.
 
-Contact: nassimbensalem42@gmail.com
+Authorized commercial exploitation of
+ARCH 1.0 + ACCE is royalty-free only while
+aggregate Covered Revenue remains strictly
+below USD 1,000,000 in every rolling
+twelve-month period.
+
+All commercial revenue attributable to ARCH,
+ACCE-C, ACCE-D, the ACCE implementation kit
+and their covered derivatives is included.
+
+At or above the threshold, prior written
+commercial authorization signed by both
+parties is mandatory.
+
+Third-party materials remain excluded and
+subject to their own rights and licenses.
+
+END OF ARCH-ACCE-01
