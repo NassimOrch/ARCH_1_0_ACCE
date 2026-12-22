@@ -188,19 +188,43 @@ It is not instantiated in the ACCE inference paths.
 
 ---
 
-## 5. Available models
+### 5. Complete model releases
 
-The release contains five loadable model variants.
+The complete trained ARCH 1.0 + ACCE model files
+are distributed through the official **GitHub Releases**
+of this repository.
 
-| Model | Description |
-|---|---|
-| `super_attention` | Original ARCH 1.0 checkpoint |
-| `super_finetuned` | Fine-tuned SuperAttention reference |
-| `acce_c_emb` | ACCE-C with EMB primary attention |
-| `acce_c_st` | ACCE-C with ST primary attention |
-| `acce_d` | ACCE-D with distributed attention heads |
+The source-code repository and the model release
+archives are separate distribution components.
 
-The original checkpoint is preserved to allow comparisons between the original architecture and the ACCE variants.
+Consult the Releases section to obtain the complete
+model archive, including the trained checkpoints
+for the five model variants:
+
+- `super_attention`
+- `super_finetuned`
+- `acce_c_emb`
+- `acce_c_st`
+- `acce_d`
+
+Each official model release should identify:
+
+- The release version.
+- The archive filename.
+- The publication date.
+- The corresponding SHA-256 checksum.
+- The applicable license.
+
+The complete trained models should be obtained
+from the official releases rather than from
+unofficial or modified copies.
+
+This repository distributes the combined
+ARCH 1.0 + ACCE package.
+
+For the standalone ARCH 1.0 architecture without
+the integrated ACCE package, consult the separate
+`ARCH_1_0` repository.
 
 ---
 
@@ -415,30 +439,90 @@ ARCH 1.0 + ACCE explores the following research areas:
 
 ## 13. Intellectual property and licensing
 
-ARCH 1.0 + ACCE is attributed to its sole author and licensor:
+ARCH 1.0 + ACCE is attributed to its author
+and rights holder:
 
 **Bensalem Nassim**
 
-The Licensed Package is distributed under the public standard terms identified as:
+This repository distributes the combined
+ARCH 1.0 + ACCE package under the public
+commercial license:
 
 `ARCH-ACCE-01`
 
-The licence establishes:
+The complete license text is provided in:
 
-- Zero licence fee for permitted commercial exploitation.
-- One shared aggregate USD 200,000 rolling twelve-month threshold.
-- Mandatory written authorization before commercial exploitation reaches or exceeds the threshold.
-- Attribution to Bensalem Nassim.
+`licence_ARCH_1_0_ACCE.md`
+
+The license establishes the conditions governing:
+
+- Access to the combined ARCH 1.0 + ACCE materials.
+- Non-commercial use and research.
+- Conditional royalty-free commercial exploitation.
+- The aggregate commercial revenue threshold.
+- Commercial authorization at or above the threshold.
+- Attribution and redistribution.
+- Derivative implementations and models.
 - Protection of the original ARCH and ACCE materials.
-- Conditions for derivative models and commercial implementations.
 
-**Important:** The public standard terms require an individualized agreement signed by both parties before licence rights begin.
+Free commercial exploitation is permitted only while
+the applicable aggregate Covered Revenue remains
+strictly below USD 1,000,000 during every rolling
+twelve-month period.
 
-See the `LICENSE` file for the complete terms.
+Once the threshold is reached or exceeded,
+free commercial authorization is suspended.
+Commercial exploitation may resume only under
+a new written commercial agreement signed by
+both parties.
 
-This is a public commercial licence, not an OSI-certified Open Source licence.
+### Relationship with the standalone ARCH 1.0 repository
 
-Third-party software, libraries, datasets, models, and dependencies remain subject to their respective licences.
+The standalone ARCH 1.0 architecture is distributed
+separately through the `ARCH_1_0` repository.
+
+That repository is governed by:
+
+`ARCH-CCL-1.1`
+
+Its complete license text is provided in:
+
+`licence_ARCH-CCL-1.1.md`
+
+The two repositories distribute distinct packages
+and have separate applicable licenses.
+
+`ARCH-ACCE-01` governs the combined ARCH 1.0 + ACCE
+package distributed through this repository.
+
+`ARCH-CCL-1.1` governs standalone ARCH 1.0
+exploitation distributed through the separate
+`ARCH_1_0` repository.
+
+The reference to ARCH-CCL-1.1 does not make that
+license automatically applicable to ordinary use
+of the combined ARCH 1.0 + ACCE package.
+
+However, standalone extraction and independent
+commercial exploitation of covered ARCH components
+from the combined package remain subject to
+ARCH-CCL-1.1, to the extent specified by the
+applicable license terms.
+
+These licenses are not interchangeable and do not
+create a double license for the same authorized
+activity.
+
+This is a public commercial license, not an
+OSI-approved Open Source License.
+
+Third-party software, libraries, datasets, models
+and dependencies remain subject to their respective
+licenses and rights.
+
+Read the complete applicable license before using,
+modifying, redistributing or commercially exploiting
+any covered material.
 
 ---
 
