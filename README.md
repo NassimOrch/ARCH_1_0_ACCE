@@ -1,3 +1,6 @@
+
+
+
 # ARCH_1_0_ACCE
 
 ### Adaptive Causal Correction and Distributed Attention
@@ -8,7 +11,7 @@ Author: **Bensalem Nassim**
 
 Release: `ARCH_1_0_ACCE_RELEASE`
 
-License: `ARCH-ACCE-01`
+Licensing terms: `ARCH-ACCE-01` (individualized signed agreement required)
 
 Status: Research implementation
 
@@ -444,37 +447,52 @@ and rights holder:
 
 **Bensalem Nassim**
 
-This repository distributes the combined
-ARCH 1.0 + ACCE package under the public
-commercial license:
+This repository distributes the integrated
+ARCH 1.0 + ACCE package under the contractual
+standard terms identified as:
 
-`ARCH-ACCE-01`
+`ARCH-ACCE-01` — Public Edition 1.1.
 
-The complete license text is provided in:
+The unsigned standard-terms document is provided as:
 
-`licence_ARCH_1_0_ACCE.md`
+`LICENCE_ARCH_1_0_ACCE.md`
+
+**Important:** ARCH-ACCE-01 is not a self-executing
+public license grant. Before copying, running, modifying,
+redistributing, deploying or otherwise exercising rights
+in the integrated package or ACCE materials, the user
+must have an individualized written agreement identifying
+the Licensee and exact package, incorporating these terms,
+and signed by both parties. This requirement applies to
+non-commercial and research use as well as commercial use.
+Downloading or reading the public README or standard-terms
+document does not itself create permission.
 
 The license establishes the conditions governing:
 
-- Access to the combined ARCH 1.0 + ACCE materials.
-- Non-commercial use and research.
-- Conditional royalty-free commercial exploitation.
+- The scope of the combined ARCH 1.0 + ACCE materials.
+- The permissions that may be granted by an executed
+  individualized agreement.
+- Conditional royalty-free commercial exploitation
+  under that signed agreement.
 - The aggregate commercial revenue threshold.
 - Commercial authorization at or above the threshold.
 - Attribution and redistribution.
 - Derivative implementations and models.
 - Protection of the original ARCH and ACCE materials.
 
-Free commercial exploitation is permitted only while
-the applicable aggregate Covered Revenue remains
+Under an executed individualized agreement, commercial
+exploitation is royalty-free only while aggregate Covered
+Revenue attributable to the Licensed Technology remains
 strictly below USD 1,000,000 during every rolling
-twelve-month period.
+twelve-month period. The threshold is not itself a grant
+of permission and does not replace the required signed
+agreement.
 
-Once the threshold is reached or exceeded,
-free commercial authorization is suspended.
-Commercial exploitation may resume only under
-a new written commercial agreement signed by
-both parties.
+Once the threshold is reached or exceeded, free commercial
+authorization is suspended. Commercial exploitation may
+resume only under a new written agreement signed by both
+parties.
 
 ### Relationship with the standalone ARCH 1.0 repository
 
@@ -485,36 +503,56 @@ That repository is governed by:
 
 `ARCH-CCL-1.1`
 
-Its complete license text is provided in:
+Its complete public license text is provided in the
+separate `ARCH_1_0` repository as:
 
-`licence_ARCH-CCL-1.1.md`
+`LICENCE_ARCH_1.0.md`
+
+The repository filename is `LICENCE_ARCH_1.0.md`;
+the license identifier remains `ARCH-CCL-1.1`, Version 1.1.
 
 The two repositories distribute distinct packages
 and have separate applicable licenses.
 
-`ARCH-ACCE-01` governs the combined ARCH 1.0 + ACCE
-package distributed through this repository.
+`ARCH-ACCE-01` governs ordinary integrated operation,
+modification and deployment of the combined ARCH 1.0
++ ACCE package, but only after the individualized
+agreement described above has been signed.
 
-`ARCH-CCL-1.1` governs standalone ARCH 1.0
-exploitation distributed through the separate
-`ARCH_1_0` repository.
+`ARCH-CCL-1.1` governs use of original ARCH-only
+materials extracted from the combined package and then
+exercised independently without ACCE. The exact
+standalone archive is embedded byte-for-byte in this
+release at `docs/source_material/ARCH_1_0_MODEL_2026-12-18.zip`;
+its SHA-256 is `c02c36cd32aa911ed7cb1a26293effc3d286b442382f15001c536347837b7e6e`,
+matching the reference distribution in ARCH-CCL-1.1.
 
-The reference to ARCH-CCL-1.1 does not make that
-license automatically applicable to ordinary use
-of the combined ARCH 1.0 + ACCE package.
+The CCL does not apply a second time merely because
+ARCH components are present or executed as integrated
+parts of the authorized combined package. Conversely,
+extracting ARCH-only materials for independent use does
+not authorize use of ACCE. ACCE source code, ACCE-C,
+ACCE-D, the ACCE implementation kit and ACCE-dependent
+derivatives remain governed by ARCH-ACCE-01 and require
+the individualized signed agreement.
 
-However, standalone extraction and independent
-commercial exploitation of covered ARCH components
-from the combined package remain subject to
-ARCH-CCL-1.1, to the extent specified by the
-applicable license terms.
+The two commercial thresholds are independent:
+ARCH-CCL-1.1 measures the CCL Beneficiary Group's
+worldwide Global Group Revenue from all business
+activities, including unrelated revenue; ARCH-ACCE-01
+measures Covered Revenue attributable to its Licensed
+Technology. If the same group separately exercises
+rights under both licenses, a receipt from the combined
+package may be included once in each distinct test
+because the CCL test is group-wide. It is not counted
+twice within either test. This does not make the
+integrated package CCL-licensed or permit double
+licensing or charging for the same integrated act.
 
-These licenses are not interchangeable and do not
-create a double license for the same authorized
-activity.
-
-This is a public commercial license, not an
-OSI-approved Open Source License.
+ARCH-ACCE-01 is an unsigned public set of contractual
+standard terms requiring an individualized agreement;
+it is not an OSI-approved Open Source License and is
+not a public grant of rights.
 
 Third-party software, libraries, datasets, models
 and dependencies remain subject to their respective
