@@ -1229,7 +1229,25 @@ rights where:
 
 (f) continued use creates a material legal risk.
 
-21.6. Consequences
+**21.6. Continuing Suspension After Threshold Breach**
+
+Once the Global Aggregate Threshold has been reached
+or exceeded during any Rolling Threshold Period,
+the free commercial authorization shall remain suspended.
+
+A subsequent decrease in Covered Revenue, expiry of
+a financial year, restructuring, disposal of assets,
+change of ownership or reduction in commercial
+activity shall not automatically reinstate the free
+commercial authorization.
+
+Commercial exploitation may resume only under a
+new written agreement signed by both parties.
+
+No automatic reinstatement, grace period or
+retroactive authorization shall apply.
+
+21.7. Consequences
 
 Upon suspension or termination, Licensee shall
 cease the affected Commercial Exploitation.
@@ -1239,7 +1257,7 @@ delete or return Licensed Materials under
 its control, except for one archival copy
 retained exclusively for legal compliance.
 
-21.7. Survival
+21.8. Survival
 
 Ownership, attribution, accrued accounting
 obligations, confidentiality, audit rights
