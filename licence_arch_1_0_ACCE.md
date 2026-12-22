@@ -268,11 +268,21 @@ Means exclusively:
 
 Salaries, operating expenses, research costs, infrastructure, cloud costs, advertising expenses, commissions, financing costs, and income taxes are not Permitted Deductions.
 
+
 **3.6. Covered Revenue**
 
 Means Covered Receipts minus Permitted Deductions.
 
 Covered Revenue is calculated before ordinary operating expenses and income taxes.
+
+For the purpose of the USD 200,000 Global Aggregate Threshold, Covered Receipts shall include only gross monetary or non-monetary consideration directly attributable to the development, distribution, licensing, sale, provision, or commercial operation of products or services that use, incorporate, or are materially enabled by the Licensed Technology.
+
+Revenue from unrelated business activities, capital investments, financing, and non-commercial grants without a commercial deliverable shall not be included.
+
+Where Licensed Technology is integrated into a product or service that also contains substantial independent functionality, only the reasonably attributable portion of the gross revenue shall be counted, using the allocation principles established in Section 7.2.
+
+The calculation shall remain subject to the aggregation, accounting, reporting, and audit provisions of this Agreement.
+
 
 **3.7. Licensee Group**
 
