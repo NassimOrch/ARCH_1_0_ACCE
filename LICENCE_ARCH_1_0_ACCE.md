@@ -1,8 +1,11 @@
+
+
+
 # PUBLIC INTELLECTUAL PROPERTY AND TECHNOLOGY
 # LICENSING TERMS
 
 ## ARCH 1.0 + ACCE
-## PUBLIC COMMERCIAL LICENSE
+## PUBLIC STANDARD TERMS FOR AN INDIVIDUALIZED LICENSE AGREEMENT
 ## ARCH-ACCE-01 — PUBLIC EDITION 1.1
 
 Copyright (c) 2025-2026 Bensalem Nassim
@@ -19,18 +22,28 @@ Contact: nassimbensalem42@gmail.com
 IMPORTANT PUBLICATION NOTICE
 ============================================================
 
-This document establishes the public standard terms
-for the ARCH 1.0 + ACCE technology package.
+This document publishes the standard contractual terms
+proposed for the ARCH 1.0 + ACCE package distributed
+through the separate ARCH_1_0_ACCE repository.
 
-It is an unsigned public standard-terms document.
+It is an unsigned standard-terms document. It is not
+itself an executed license, a public-use license or a
+unilateral grant of permission.
 
-It does not independently grant a license to an
-unidentified person or organization.
+No person or organization receives permission to copy,
+execute, modify, adapt, redistribute, deploy or otherwise
+exercise rights in Licensed Materials merely by reading,
+downloading or receiving this document or the package.
 
-A separate individualized written agreement,
-identifying the Licensee and signed by both parties,
-is mandatory before any use requiring permission
-under this License may begin.
+Before any act requiring rights from the Licensor may
+begin, the Licensor and the identified Licensee must
+execute an individualized written agreement that
+incorporates these terms and identifies the exact
+Licensed Package. This requirement applies to
+non-commercial, research and commercial use alike.
+
+The public availability of the repository or release
+archive does not waive this execution requirement.
 
 The commercial threshold is:
 
@@ -55,6 +68,12 @@ It is not multiplied by the number of:
 - users;
 - projects;
 - commercial distribution channels.
+
+This aggregate threshold applies only to Covered Revenue
+within the scope of ARCH-ACCE-01. It does not include
+standalone ARCH-only exploitation governed separately
+by ARCH-CCL-1.1, and it does not replace or offset the
+commercial threshold in that separate license.
 
 The License fee for authorized commercial
 exploitation strictly below the threshold is:
@@ -152,6 +171,15 @@ ARCH 1.0 + ACCE technology package.
 
 2.2. Licensed Package
 
+The Licensed Package consists of the exact archives
+identified by filename and SHA-256 digest in Schedule D.
+The primary integrated release is the ARCH_1_0_ACCE
+repository's ARCH_1_0_ACCE_RELEASE.zip. The archive
+contains the integrated ARCH 1.0 + ACCE implementation
+and, under docs/source_material/, a byte-for-byte copy
+of the standalone ARCH 1.0 reference archive identified
+in Article 2.2 of ARCH-CCL-1.1.
+
 The Licensed Package consists of:
 
 A. ARCH_1_0_ACCE_RELEASE.zip
@@ -197,11 +225,14 @@ in Schedule D.
 
 ACCE-C and ACCE-D are expressly included.
 
-The commercial authorization also covers
-the ACCE implementation kit when used
-independently of the complete ARCH model,
-provided the use remains within the rights
-and scope of this Agreement.
+The authorization under an executed individualized
+agreement also covers the ACCE implementation kit
+when used independently of the complete ARCH model,
+provided the use remains within the rights and scope
+of that agreement.
+
+This clause does not grant permission by itself; the
+execution requirement in Articles 1 and 24 applies.
 
 2.4. No future versions
 
@@ -411,7 +442,8 @@ operating expenses and income taxes.
 It includes commercial revenue attributable
 to products and services using:
 
-- ARCH 1.0;
+- ARCH 1.0 only when integrated with or used as
+  part of the authorized ARCH 1.0 + ACCE package;
 - ACCE-C;
 - ACCE-D;
 - the ARCH 1.0 + ACCE integration;
@@ -457,8 +489,15 @@ is excluded.
 
 5.2. ARCH revenue
 
-Revenue from products, services, software
-and commercial activities using ARCH is included.
+Revenue attributable to ARCH 1.0 is included only
+where ARCH is integrated with or used as part of the
+authorized ARCH 1.0 + ACCE package or a covered
+derivative of that integrated package.
+
+Independent exploitation of ARCH 1.0 without ACCE,
+as described in Article 10.2, is excluded from
+Covered Revenue under this Agreement and is governed
+by ARCH-CCL-1.1.
 
 5.3. ACCE revenue
 
@@ -660,21 +699,40 @@ ARTICLE 10 — STANDALONE ARCH EXPLOITATION
 
 10.1. Combined-package use
 
-Ordinary installation, operation, execution,
+Once an individualized agreement has been executed,
+ordinary installation, operation, execution,
 integration, testing, maintenance, modification
 and commercial deployment of ARCH components
-strictly as part of the authorized ARCH 1.0
-+ ACCE package are governed by this Agreement.
+strictly as part of the exact authorized ARCH 1.0
++ ACCE package are governed exclusively by
+ARCH-ACCE-01. The same integrated act is not also
+subject to a separate ARCH-CCL-1.1 authorization.
+
+This rule covers the integrated release identified
+in Schedule D, including its ACCE variants and the
+ARCH components operating within those variants.
 
 10.2. Standalone ARCH
 
-Extraction, separation, reproduction,
-redistribution, deployment, licensing,
-commercialization or other independent
-exploitation of original ARCH 1.0 components
-outside the combined package is governed
-by ARCH-CCL-1.1, where the relevant rights
-are controlled by the Licensor.
+Extraction, separation, reproduction, redistribution,
+deployment, licensing, commercialization or other
+independent exploitation of original ARCH 1.0 materials
+outside the combined package, without ACCE, is governed
+by ARCH-CCL-1.1 where the relevant rights are controlled
+by the Licensor. This includes independent use of the
+embedded ARCH_1_0_MODEL_2026-12-18.zip archive, whose
+SHA-256 digest is stated in Article 2.2 of ARCH-CCL-1.1.
+
+The CCL applies to the extracted ARCH-only material and
+its covered derivatives; it does not apply merely because
+those same ARCH components are present or executed as
+integrated components of the authorized combined package.
+
+Any separate use, extraction or distribution of ACCE
+source code, ACCE-C, ACCE-D, the ACCE implementation kit
+or derivatives materially relying on ACCE remains within
+ARCH-ACCE-01 and requires the individualized agreement
+specified in Articles 1 and 24.
 
 10.3. Examples
 
@@ -696,8 +754,12 @@ Standalone exploitation includes:
 
 10.4. Prior authorization
 
-Before standalone commercial exploitation,
-the Licensee must comply with ARCH-CCL-1.1.
+Before exercising rights in extracted ARCH-only
+materials, the person must comply with ARCH-CCL-1.1.
+The CCL is a separate public license and its own
+acceptance and commercial-threshold conditions apply.
+The individualized ARCH-ACCE-01 agreement does not
+replace, amend or satisfy the CCL.
 
 10.5. Threshold independence
 
@@ -718,20 +780,41 @@ of mechanisms, algorithms, models or software
 without unauthorized use of protected ARCH
 materials or confidential information.
 
-10.8. No double licensing
+10.8. No double licensing; separate thresholds
 
-The same activity shall not be charged or
-classified under both licenses merely because
-the combined package contains ARCH.
+One and the same integrated act of operating,
+modifying or deploying the authorized combined
+ARCH 1.0 + ACCE package is governed exclusively
+by ARCH-ACCE-01 and is not separately licensed
+or charged under ARCH-CCL-1.1.
 
-Combined-package activities are governed
-by ARCH-ACCE-01.
+Independent exploitation of ARCH-only material
+is governed by ARCH-CCL-1.1. Independent use of
+ACCE material, or a derivative materially relying
+on ACCE, is governed by ARCH-ACCE-01 and requires
+an executed individualized agreement.
 
-Standalone ARCH activities are governed
-by ARCH-CCL-1.1.
+The two licenses have separate and independent
+commercial tests. ARCH-CCL-1.1 measures the CCL
+Beneficiary Group's worldwide Global Group Revenue,
+including all of that Group's commercial activities,
+whether or not they use ARCH. ARCH-ACCE-01 measures
+Covered Revenue attributable to the Licensed Technology.
+Neither threshold creates permission under the other
+license, offsets the other threshold or merges the
+two calculations.
 
-The same external revenue shall not be
-counted twice for the same economic transaction.
+If the same Beneficiary Group separately exercises
+ARCH-CCL-1.1 rights for standalone ARCH and ARCH-ACCE-01
+rights for the combined package or ACCE materials, a
+receipt attributable to the combined package may also
+form part of the CCL's Global Group Revenue because
+that CCL measure is group-wide. The same receipt is
+then reflected once in each distinct test, not counted
+twice within either test. This does not make the
+combined-package activity subject to the CCL, and it
+does not permit one integrated act to be licensed or
+charged twice.
 
 ============================================================
 ARTICLE 11 — GLOBAL COMMERCIAL THRESHOLD
@@ -747,9 +830,15 @@ IN EVERY ROLLING TWELVE-MONTH PERIOD.
 
 11.2. Shared threshold
 
-One aggregate threshold applies to:
+One aggregate threshold under this Agreement applies
+to the following Covered Revenue streams. ARCH 1.0
+revenue is included only when attributable to its use
+within the authorized integrated ARCH 1.0 + ACCE
+package or a covered derivative of that package; it
+does not include standalone ARCH-only exploitation
+subject to ARCH-CCL-1.1.
 
-- ARCH 1.0;
+- integrated ARCH 1.0;
 - ACCE-C;
 - ACCE-D;
 - ARCH 1.0 + ACCE;
@@ -1453,6 +1542,19 @@ A.1. ARCH 1.0 + ACCE release
 
 ARCH_1_0_ACCE_RELEASE.zip
 
+The release contains the integrated ARCH 1.0 + ACCE
+implementation. It also embeds the exact standalone
+ARCH 1.0 reference archive at:
+
+docs/source_material/ARCH_1_0_MODEL_2026-12-18.zip
+
+That embedded archive is identified by SHA-256
+c02c36cd32aa911ed7cb1a26293effc3d286b442382f15001c536347837b7e6e
+and remains separately governed by ARCH-CCL-1.1
+when extracted and used independently. Its mere
+presence or integrated use within this release does
+not create a second CCL authorization requirement.
+
 Includes:
 
 - ARCH 1.0 model and original checkpoint;
@@ -1557,7 +1659,10 @@ USD 1,000,000.
 - Before reaching the threshold: prior
   negotiation and signed authorization required.
 - Above threshold: no automatic paid tier.
-- ARCH revenue: included.
+- ARCH revenue: included only when attributable to
+  the integrated ARCH 1.0 + ACCE package or its
+  covered derivatives; standalone ARCH-only revenue
+  is excluded and governed by ARCH-CCL-1.1.
 - ACCE-C revenue: included.
 - ACCE-D revenue: included.
 - ACCE implementation kit revenue: included.
